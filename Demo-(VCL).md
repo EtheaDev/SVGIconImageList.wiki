@@ -9,6 +9,6 @@ With the demo you can:
 * change VCL style to check visibility on different colors
 * see also the SVGIconImage component in action (with the Delphi Logo)
 
-From the demo you can launch the Advanced component editor, so you can debug it in a simple way if you have trouble using it at design-time.
+From the demo you can launch the [Advanced component editor](Component-Editor-(VCL)), so you can debug it in a simple way if you have trouble using it at design-time.
 
 This Demo uses a sample of free SVG Icons from "Icons8", stored into Demo/flat-color-icons folder.
