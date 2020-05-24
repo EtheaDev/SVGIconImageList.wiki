@@ -58,6 +58,6 @@ Notice that if you set True to StoreAsText, then the Icons are stored into dfm w
     Top = 432
     Images = {}
 ```
-In the [Demo](Demo) supplied you can see the features in action...
+In the [Demo](Demo-(VCL)) supplied you can see the features in action...
 
 Discover the [component properties and methods here](Overview-(VCL))
