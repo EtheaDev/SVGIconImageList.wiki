@@ -29,3 +29,9 @@ SVGIconImageList.Size := Value;
 The imagelist redraw all the Icons with perfect rescaling!
 
 If you are building an High-DPI enabled application, the component resize itself according to the Form where it is placed, but if the component is placed into a Datamodule, you must resize icons by yourself, settings the new size.
+
+***
+
+**Q. Can I show an SVG Image into a TImage?**
+
+A. Yes, using the special TSVGIconImage component you can show an SVG image of the ImageList at any Size, as you can see in the Demo.
