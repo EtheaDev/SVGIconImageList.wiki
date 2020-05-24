@@ -1,4 +1,12 @@
 # Demo SVGIconImageListDemo (VCL)
 
-Using the Demo project "SVGIconImageListDemo" located in: SVGIconImageList\Demo\DXXX (differnt folder for any Delphi version) you can see how it simple to use this component.
+The Demo is located into specific Delphi version folder: Demo\DXXX\SVGIconImageListDemo.dpr
 
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Demo.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Demo.jpg)
+
+With the demo you can:
+* resize icons at any dimension
+* change VCL style to check visibility on different colors
+* see also the SVGIconImage component in action (with the Delphi Logo)
+
+This Demo uses a sample of free SVG Icons from "Icons8", stored into Demo/flat-color-icons folder.
