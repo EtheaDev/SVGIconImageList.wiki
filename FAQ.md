@@ -1,0 +1,31 @@
+# FAQ - Tips and tricks
+
+**Q. The components are free to use?**
+
+A. Yes, they are completely free of use, under Apache license version 2.0. In the repository there are also the sources of SVG library made by Martin Walter that are free of use for commercial and non-commercial use, as long as the author is credited.
+
+***
+
+**Q. The flat-color-icons used in the demos are free to use?**
+
+A. Yes, they are available from: [https://github.com/icons8/flat-color-icons.git](https://github.com/icons8/flat-color-icons.git).
+
+You can find more Icon Fonts free to use in the web. 
+
+***
+
+**Q. Which Delphi version is supported?**
+
+A. The VCL component works from Delphi 10.2 to current version. The FMX is under development.
+
+***
+
+**Q. Can I resize the icons at run-time?**
+
+A. Yes, it is very simple: in the VCL version you need only one line of code:
+```pascal
+SVGIconImageList.Size := Value;
+```
+The imagelist redraw all the Icons with perfect rescaling!
+
+If you are building an High-DPI enabled application, the component resize itself according to the Form where it is placed, but if the component is placed into a Datamodule, you must resize icons by yourself, settings the new size.
