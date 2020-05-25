@@ -1,12 +1,12 @@
 ## Welcome to the SVGIconFontImageList guide (VCL)
 
-Actual official version 1.0 (VCL)
+Actual official version 1.1 (VCL)
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png)
 
-...FMX version is under development... stay tuned!
+The VCL components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Other Delphi versions are on the road-map.
 
-The VCL component is compatible with Delphi versions starting from Delphi 10.2 to actual version. Other Delphi versions are on the road-map.
+The FMX components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Now the only platform supported is Windows!
 
 In this repository you can find all the sources of components and some demos.
 
@@ -14,6 +14,9 @@ In this repository you can find all the sources of components and some demos.
 
 This image shows the component editor and the Demo (VCL version)
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg)
+
+This image shows the component editor and the Demo (FMX version)
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SampleFMX.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SampleFMX.jpg)
 
 ## Quick overview of SVGIconImageList VCL Version ##
 
