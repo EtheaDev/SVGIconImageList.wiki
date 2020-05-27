@@ -1,6 +1,6 @@
-## Welcome to the SVGIconFontImageList guide (VCL)
+## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-Actual official version 1.1 (VCL)
+Actual official version 1.2 (VCL+FMX)
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png)
 
