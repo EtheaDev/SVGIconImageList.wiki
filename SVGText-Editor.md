@@ -8,6 +8,8 @@ In this figure you can see the property editor for VCL version:
 
 In the left you can edit the SVGText property: changing the text updates the icon image on the right to give you an immediate feedback.
 
+Use "Proportional" check-box to view the image full stretched.
+
 At the bottom, you can use "Load..." button to load the text from an .svg file, or you can use "Save..." button to save the text to an .svg file.
 
 Using the central splitter or resizing the form, you can resize the SVGText Editor and the Icon.
