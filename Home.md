@@ -29,15 +29,21 @@ Use the [advanced Component Editor (VLC)](Component-Editor-(VCL)) to easily crea
 
 Resize Icons at any pixel size settings Size (or Width and Height) of the ImageList.
 
-## Demo
+## Demos
 
-The [Demo](Demo-(VCL)) is located into specific Delphi version folder: Demo\DXXX\SVGIconImageListDemo.dpr
+The [VCL Demo](Demo-(VCL)) is located into specific Delphi version folder: Demo\DXXX\SVGIconImageListDemo.dpr
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Demo.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Demo.jpg)
 
-With the demo you can resize icons at any dimension, change VCL style to check visibility on different colors.
+With the demo you can resize icons at any dimension, change VCL style to check visibility on different colors, apply GrayScale effect or Fixed Color effect and resize SVGIconImage to se a perfect rescaling of icons.
 
-This Demo uses a sample of free SVG Icons from "Icons8", stored into Demo/flat-color-icons folder.
+The [FMX Demo](Demo-(FMX)) is located into specific Delphi version folder: Demo\DXXX\SVGIconImageListDemoFMX.dpr
+
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/DemoFMX.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/DemoFMX.jpg)
+
+With the demo you can see the icons at different dimension, into ListBoxitems, and into different TGliph with perfect rescaling of icons. You can apply GrayScale effect or Fixed Color Effect.
+
+Those Demos uses a sample of free SVG Icons from "Icons8", stored into Demo/flat-color-icons folder.
 
 ## Installation
 
