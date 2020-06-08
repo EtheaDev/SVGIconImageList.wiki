@@ -11,10 +11,14 @@ Into component TSVGIconImageListFMX you can define:
 * AutoSizeBitmaps (default true) to obtain "dynamic" Bitmaps scaled for the requested components. If AutoSizeBitmaps is false it's possibile to build "static" Bitmaps with different Scale factors, as a normal ImageList that uses bitmap files.
 * Size (default 32) to set the same Size for all the icons in the Source Collection, if you don't use the AutoSizeBitmaps option.
 * Opacity (default Opacity for any source Items)
+* GrayScale: (default false) to apply grayscale color effect to any icon of the collection
+* FixedColor: (default inherit_color) to apply a single fixed color to any icon of the collection
 
 At TSVGIconSourceItem level you can define, for each source item of the ImageList:
 * SVGText: SVG value in text format
-* IconName (required)
+* IconName (required and unique)
+* GrayScale: (default false) to apply grayscale color effect to the icon
+* FixedColor: (default inherit_color) to apply a single fixed color to the icon
 
 if you want, you can also use specific values, different from default in ImageList:
 * Opacity (if different by ImageList Opacity)
