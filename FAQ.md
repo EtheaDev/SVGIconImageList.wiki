@@ -36,11 +36,15 @@ If you are building an High-DPI enabled application, the component resize itself
 
 A. Yes, using the special TSVGIconImage component you can show an SVG image of the ImageList at any Size, as you can see in the Demo.
 
+***
+
 **Q. Can I change the color of all Icons?**
 
 A. Yes, using FixedColor property at ImageList level or at single icon level you can easily change the color of all the icons without need to have different collections with different colors.
 
 **Q. Can I apply some color effect to the Icons?**
+
+***
 
 A. Yes, using GrayScale property at ImageList level or at single icon level you can easily change the appereance of any colored icon to a gray-scale icon, so you can easily give the classic "disabled" feed-back of your icons.
 
