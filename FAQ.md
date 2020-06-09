@@ -16,7 +16,7 @@ You can find more Icon Fonts free to use in the web.
 
 **Q. Which Delphi version is supported?**
 
-A. The VCL component works from Delphi 10.2 to current version. The FMX is under development.
+A. The VCL component works from Delphi XE6 to current version. The FMX (Windows Platform) from Delphi 10.3, but you can probably compile with previous versions.
 
 ***
 
@@ -35,3 +35,12 @@ If you are building an High-DPI enabled application, the component resize itself
 **Q. Can I show an SVG Image into a TImage?**
 
 A. Yes, using the special TSVGIconImage component you can show an SVG image of the ImageList at any Size, as you can see in the Demo.
+
+**Q. Can I change the color of all Icons?**
+
+A. Yes, using FixedColor property at ImageList level or at single icon level you can easily change the color of all the icons without need to have different collections with different colors.
+
+**Q. Can I apply some color effect to the Icons?**
+
+A. Yes, using GrayScale property at ImageList level or at single icon level you can easily change the appereance of any colored icon to a gray-scale icon, so you can easily give the classic "disabled" feed-back of your icons.
+
