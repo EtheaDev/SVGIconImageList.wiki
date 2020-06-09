@@ -12,7 +12,7 @@
 * [Demo Project (FMX)](Demo-(FMX))
   * [Demo for TSVGIconImageFMX](TSVGIconImageFMX-Demo)
   * [Demo for TSVGIconImageListFMX](TSVGIconImageListFMX-Demo)
-* [Deploy of the application](Deploy-Applications)
+* Deploy of the application
   * [Deploy VCL](Deploy-VCL)
   * [Deploy FMX](Deploy-FMX)
 * [FAQ](FAQ)
