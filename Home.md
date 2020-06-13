@@ -12,7 +12,7 @@ Actual official version 1.4 (VCL+FMX)
 
 | TvirtualImageList | SVGIconImageList | Differences | 
 | ------------- | ------------- |-|
-| ImageCollection | SVGIconImageList | Collection of source images |
+| ImageCollection | SVGIconImageList | Collection of source images. **It is not necessary to provide different images for different scales.** |
 | AutoFill  | (none) | SVGIconImageList autofill always the ImageList with all the Icons present into the Collection |
 | AutoFillMode  | GrayScale | AutoFill=afmDisabled is equivalent to GrayScale property|
 | DisabledGrayScale | DisabledGrayScale |  |
@@ -26,8 +26,7 @@ Actual official version 1.4 (VCL+FMX)
 | Scaled | Scaled |  | 
 | (none) | Opacity | A simple way to set Opacity for all Images |
 | (none) | FixedColor | A simple way to set a fixed color for all Images | 
-| (none) | StoreAsText | To save Images data into dfm in text (SVG) mode |
- 
+| (none) | StoreAsText | To save Images data into dfm in text (SVG) mode | 
 
 The VCL components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Other Delphi versions are on the road-map.
 
