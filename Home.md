@@ -1,15 +1,33 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-**SVGIconImageList is an extended ImageList for Delphi (VCL+FMX) to simplify use of SVG Icons (resize, opacity, grayscale and more...)**
+| Component | Description |
+| - | - |
+| ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png) | **SVGIconImageList is an extended ImageList for Delphi (VCL+FMX) to simplify use of SVG Icons (resize, opacity, grayscale and more...)** |
+| ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png) | **SVGIconImage is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...)** |
 
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png)
-
-**SVGIconImage is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...)**
-
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png)
+### Flexible as a VirtualImageList
 
 SVGIconImageList, as a TVirtualImageList+TImageCollection, can draw icons in SVG format at any resolution. The ImageList scales automatically when DPI changed. You can use those components from Delphi DXE6 to actual version.
 Actual official version 1.4 (VCL+FMX)
+
+| TvirtualImageList | SVGIconImageList | Differences | 
+| ------------- | ------------- |-|
+| ImageCollection | SVGIconImageList | Collection of source images |
+| AutoFill  | (none) | SVGIconImageList autofill always the ImageList with all the Icons present into the Collection |
+| AutoFillMode  | GrayScale | AutoFill=afmDisabled is equivalent to GrayScale property|
+| DisabledGrayScale | DisabledGrayScale |  |
+| DisabledOpacity | DisabledOpacity |  |
+| DisableSuffix | (none) | not implemented |
+| Height | Height |  |
+| Width | Width |  |
+| (none) | Size | A simple way to setup Width and Height |
+| Images | Images |  | 
+| PreserveItems | (none) | not implemented |
+| Scaled | Scaled |  | 
+| (none) | Opacity | A simple way to set Opacity for all Images |
+| (none) | FixedColor | A simple way to set a fixed color for all Images | 
+| (none) | StoreAsText | To save Images data into dfm in text (SVG) mode |
+ 
 
 The VCL components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Other Delphi versions are on the road-map.
 
