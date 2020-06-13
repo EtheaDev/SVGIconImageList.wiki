@@ -11,20 +11,20 @@ Actual official version 1.5 (VCL+FMX)
 
 SVGIconImageList, as a TVirtualImageList+TImageCollection, can draw icons in SVG format at any resolution. The ImageList scales automatically when DPI changed.
 
-| TvirtualImageList | SVGIconImageList | Differences | 
+| TVirtualImageList | SVGIconImageList | Differences | 
 | ------------- | ------------- |-|
 | ImageCollection | SVGIconImageList | Collection of source images. **It is not necessary to provide different images for different scales.** |
 | AutoFill  | (none) | ImageList is always filled with all the Icons of the Collection |
 | AutoFillMode  | GrayScale | AutoFill=afmDisabled is equivalent to GrayScale property|
-| DisabledGrayScale | DisabledGrayScale |  |
-| DisabledOpacity | DisabledOpacity |  |
+| DisabledGrayScale | DisabledGrayScale | Same as TVirtualImageList |
+| DisabledOpacity | DisabledOpacity | Same as TVirtualImageList |
 | DisableSuffix | (none) | not implemented |
-| Height | Height |  |
-| Width | Width |  |
+| Height | Height | Same as TVirtualImageList |
+| Width | Width | Same as TVirtualImageList |
 | (none) | Size | A simple way to setup Width and Height |
-| Images | Images |  | 
+| Images | Images | Same as TVirtualImageList | 
 | PreserveItems | (none) | not implemented |
-| Scaled | Scaled |  | 
+| Scaled | Scaled | Same as TVirtualImageList | 
 | (none) | Opacity | A simple way to set Opacity for all Images |
 | (none) | FixedColor | A simple way to set a fixed color for all Images | 
 | (none) | StoreAsText | To save Images data into dfm in text (SVG) mode | 
