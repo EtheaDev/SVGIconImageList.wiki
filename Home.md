@@ -1,5 +1,7 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
+Actual official version 1.5 (VCL+FMX)
+
 | Component | Description |
 | - | - |
 | ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png) | **SVGIconImageList is an extended ImageList for Delphi (VCL+FMX) to simplify use of SVG Icons (resize, opacity, grayscale and more...)** |
@@ -7,8 +9,7 @@
 
 ### Flexible as a VirtualImageList
 
-SVGIconImageList, as a TVirtualImageList+TImageCollection, can draw icons in SVG format at any resolution. The ImageList scales automatically when DPI changed. You can use those components from Delphi DXE6 to actual version.
-Actual official version 1.4 (VCL+FMX)
+SVGIconImageList, as a TVirtualImageList+TImageCollection, can draw icons in SVG format at any resolution. The ImageList scales automatically when DPI changed.
 
 | TvirtualImageList | SVGIconImageList | Differences | 
 | ------------- | ------------- |-|
@@ -28,7 +29,7 @@ Actual official version 1.4 (VCL+FMX)
 | (none) | FixedColor | A simple way to set a fixed color for all Images | 
 | (none) | StoreAsText | To save Images data into dfm in text (SVG) mode | 
 
-The VCL components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Other Delphi versions are on the road-map.
+The VCL components are compatible with Delphi versions starting from Delphi XE6 to actual version.
 
 The FMX components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Now the only platform supported is Windows!
 
