@@ -14,7 +14,7 @@ SVGIconImageList, as a TVirtualImageList+TImageCollection, can draw icons in SVG
 | TvirtualImageList | SVGIconImageList | Differences | 
 | ------------- | ------------- |-|
 | ImageCollection | SVGIconImageList | Collection of source images. **It is not necessary to provide different images for different scales.** |
-| AutoFill  | (none) | SVGIconImageList autofill always the ImageList with all the Icons present into the Collection |
+| AutoFill  | (none) | ImageList is always filled with all the Icons of the Collection |
 | AutoFillMode  | GrayScale | AutoFill=afmDisabled is equivalent to GrayScale property|
 | DisabledGrayScale | DisabledGrayScale |  |
 | DisabledOpacity | DisabledOpacity |  |
