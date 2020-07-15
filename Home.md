@@ -1,6 +1,6 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-Actual official version 1.5 (VCL+FMX)
+### Actual official version 1.6 (VCL+FMX)
 
 | Component | Description |
 | - | - |
@@ -36,7 +36,6 @@ The FMX components are compatible with Delphi versions starting from Delphi 10.2
 In this repository you can find all the sources of components and some demos.
 
 ## Preview ##
-
 This image shows the component editor and the Demo (VCL version)
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg)
 
@@ -53,6 +52,12 @@ Use the [advanced Component Editor (VLC)](Component-Editor-(VCL)) to easily crea
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg)
 
 Resize Icons at any pixel size settings Size (or Width and Height) of the ImageList.
+
+## SVG Icon Explorer Utility
+
+The [SVG Icon Explorer](SVGIconExplorer) utility is located into SVGExplorer folder
+
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGIconExplorer.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGIconExplorer.jpg)
 
 ## Demos
 
