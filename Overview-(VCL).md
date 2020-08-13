@@ -50,6 +50,9 @@ TSVGImageCollection is a VCL component for Delphi that contains a list of TSVGIc
 * ClearIcons
 * Count: of icons into Collection
 
+### Advanced Component Editor
+At design time is very easy to build the collection Icons using [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
+
 ## TSVGIconImageList
 TSVGIconImageList is a VCL component for Delphi derived from TImageList component, that build icons using SVG (Scalable Vector Graphics) images using an embedded Image Collection (SVGIconItems) of TSVGIconItem items.
 
