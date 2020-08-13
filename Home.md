@@ -13,11 +13,11 @@
 
 A single SVGIconImageList can draw icons in SVG format at any resolution as made by using a TVirtualImageList+TImageCollection.  The ImageList, placed on a form, scales automatically when DPI changes.
 
-If you want full support for Icons with different scales on different Forms, you must use TSVGVirtualImageList
+If you want a full support for High-DPI in a multi-form application on multi-monitors, you must use a single TSVGIconImageCollection into a centralized resource (like a Datamodule) and add a TSVGVirtualImageList (connected to this Collection) on every form of your app.
 
-| TVirtualImageList | SVGIconImageList | Differences | 
+| TVirtualImageList | TSVGIconVirtualImageList | Differences | 
 | ------------- | ------------- |-|
-| ImageCollection | SVGIconImageList | Collection of source images. **It is not necessary to provide different images for different scales.** |
+| TImageCollection | TSVGIconImageCollection | Collection of source images. |
 | AutoFill  | (none) | ImageList is always filled with all the Icons of the Collection |
 | AutoFillMode  | GrayScale | AutoFill=afmDisabled is equivalent to GrayScale property|
 | DisabledGrayScale | DisabledGrayScale | Same as TVirtualImageList |
@@ -33,7 +33,7 @@ If you want full support for Icons with different scales on different Forms, you
 | (none) | FixedColor | A simple way to set a fixed color for all Images | 
 | (none) | StoreAsText | To save Images data into dfm in text (SVG) mode | 
 
-The VCL components are compatible with Delphi versions starting from Delphi XE6 to actual version.
+The VCL components are compatible with Delphi versions starting from Delphi XE4 to actual version.
 
 The FMX components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Now the only platform supported is Windows!
 
