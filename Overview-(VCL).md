@@ -1,11 +1,59 @@
 # Overview of the VCL components
 
+Those Components are available at "Ethea" page, after installing the design-time Package located in \Packages\DXXX\dclSVGIconImageList.dpk
+
+## TSVGIconVirtualImageList
+TSVGIconVirtualImageList is a VCL component for Delphi that can be linked to an SVGImageCollection, to provide an ImageList of SVG Icons that can be scaled at any resolution and DPI scale factor.
+
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconVirtualImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconVirtualImageListComponentIcon.png)
+
+### Properties
+At component level you can define:
+* Collection: the collection of the icons (see TSVGIconCollection)
+* Size (in pixel) of the icons or Width and Height (Width and Height can be different)
+* Width and Height (if the width and Height are different)
+* StoreAsText: (default false) to save ImageList into dfm in binary or in SVG Text (useful for Version Control of content)
+* Opacity: (from 255 to 0) to set Opacity of all Icons
+* Scaled: (from Delphi 10.3)
+* GrayScale: (default false) to apply grayscale color effect to any icon of the collection
+* FixedColor: (default inherit_color) to apply a single fixed color to any icon of the collection
+#### Access to image collection:
+* Images[Index]: TSVG
+* Names[Index]: string
+
+### Methods
+**Multiple Icons methods:**
+* LoadFromFiles
+* GetIndexByName
+* DPIChanged
+
+## TSVGVirtualImageCollection 
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageCollectionComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageCollectionComponentIcon.png)
+
+TSVGImageCollection is a VCL component for Delphi that contains a list of TSVGIconItem, a set of SVG (Scalable Vector Graphics) images.
+
+### Properties
+* SVGIconItems: the collection of the Images
+* StoreAsText (default false) to save ImageList into dfm in binary or in SVG Text (useful for Version Control of content)
+
+#### Properties available for single Icon:
+* SVGText: the text of image in SVG format
+* SVGIconName (optional): a name associated to the icon (default the filename)
+* GrayScale: (default false) to apply grayscale color effect to the icon
+* FixedColor: (default inherit_color) to apply a single fixed color to the icon
+
+### Methods
+* Add
+* Delete(Index)
+* Remove(Index)
+* IndexOf(Name)
+* ClearIcons
+* Count: of icons into Collection
+
 ## TSVGIconImageList
-TSVGIconImageList is a VCL component for Delphi derived from TImageList component, that build icons using SVG (Scalable Vector Graphics) images.
+TSVGIconImageList is a VCL component for Delphi derived from TImageList component, that build icons using SVG (Scalable Vector Graphics) images using an embedded Image Collection (SVGIconItems) of TSVGIconItem items.
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png)
-
-The Component is available at "Ethea" page, after installing the design-time Package located in \Packages\DXXX\dclSVGIconImageList.dpk
 
 ### Properties
 At component level you can define:
