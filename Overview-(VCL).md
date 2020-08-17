@@ -16,7 +16,7 @@ At component level you can define:
 * Opacity: (from 255 to 0) to set Opacity of all Icons
 * Scaled: (from Delphi 10.3)
 * GrayScale: (default false) to apply grayscale color effect to any icon of the collection
-* FixedColor: (default inherit_color) to apply a single fixed color to any icon of the collection
+* FixedColor: (TColor: default clDefault) to apply a single fixed color to any icon of the collection
 #### Access to image collection:
 * Images[Index]: TSVG
 * Names[Index]: string
@@ -40,7 +40,7 @@ TSVGImageCollection is a VCL component for Delphi that contains a list of TSVGIc
 * SVGText: the text of image in SVG format
 * SVGIconName (optional): a name associated to the icon (default the filename)
 * GrayScale: (default false) to apply grayscale color effect to the icon
-* FixedColor: (default inherit_color) to apply a single fixed color to the icon
+* FixedColor: (TColor: default clDefault) to apply a single fixed color to the Icon
 
 ### Methods
 * Add
