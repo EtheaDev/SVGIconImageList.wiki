@@ -9,6 +9,10 @@
 | ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png) | **SVGIconImageList** is an extended ImageList for Delphi (VCL+FMX) with an embedded SVG image collection, to simplify use of SVG Icons (resize, opacity, grayscale and more...) |
 | ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png) | **SVGIconImage** is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...) |
 
+### Index help guide
+
+Go to the [Index](Index) of the guide form complete support!
+
 ### Flexible as a VirtualImageList
 
 A single SVGIconImageList can draw icons in SVG format at any resolution as made by using a TVirtualImageList+TImageCollection.  The ImageList, placed on a form, scales automatically when DPI changes.
@@ -86,10 +90,6 @@ Clone repository, open Package Group "SVGIconImageGroupPackages.groupproj" of yo
 Build RunTime package: SVGIconImageList_DXXX
 
 Install DesignTime package: dclSVGIconImageList_DXXX
-
-## Getting started
-
-Start [here](Index) for further information.
 
 ## License
 
