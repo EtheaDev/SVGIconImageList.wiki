@@ -12,7 +12,6 @@ At component level you can define:
 * Collection: the collection of the icons (see TSVGIconCollection)
 * Size (in pixel) of the icons or Width and Height (Width and Height can be different)
 * Width and Height (if the width and Height are different)
-* StoreAsText: (default false) to save ImageList into dfm in binary or in SVG Text (useful for Version Control of content)
 * Opacity: (from 255 to 0) to set Opacity of all Icons
 * Scaled: (from Delphi 10.3)
 * GrayScale: (default false) to apply grayscale color effect to any icon of the collection
@@ -34,7 +33,6 @@ TSVGImageCollection is a VCL component for Delphi that contains a list of TSVGIc
 
 ### Properties
 * SVGIconItems: the collection of the Images
-* StoreAsText (default false) to save ImageList into dfm in binary or in SVG Text (useful for Version Control of content)
 
 #### Properties available for single Icon:
 * SVGText: the text of image in SVG format
@@ -61,7 +59,6 @@ TSVGIconImageList is a VCL component for Delphi derived from TImageList componen
 ### Properties
 At component level you can define:
 * Size (in pixel) of the icons or Width and Height (Width and Height can be different)
-* StoreAsText: (default false) to save ImageList into dfm in binary or in SVG Text (useful for Version Control of content)
 * Opacity: (from 255 to 0) to set Opacity of all Icons
 * SVGIconItems: the collection of the icons (TSVGIconItems collection of TSVGIconItem).
 * Scaled: (from Delphi 10.3)
