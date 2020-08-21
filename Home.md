@@ -34,8 +34,8 @@ If you want a full support for High-DPI in a multi-form application on multi-mon
 | PreserveItems | (none) | not implemented |
 | Scaled | Scaled | Same as TVirtualImageList | 
 | (none) | Opacity | A simple way to set Opacity for all Images |
-| (none) | FixedColor | A simple way to set a fixed color for all Images | 
-| (none) | StoreAsText | To save Images data into dfm in text (SVG) mode | 
+| (none) | FixedColor | A simple way to set a fixed color for all Images |
+| (none) | GrayScale | A simple way to set all Images to Grayscale colors |   
 
 The VCL components are compatible with Delphi versions starting from Delphi XE4 to actual version.
 
