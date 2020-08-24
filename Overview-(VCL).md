@@ -32,7 +32,7 @@ At component level you can define:
 TSVGImageCollection is a VCL component for Delphi that contains a list of TSVGIconItem, a set of SVG (Scalable Vector Graphics) images.
 
 ### Properties
-* SVGIconItems: the collection of the Images
+* SVGIconItems: a collection of SVGIconItem (the Images)
 
 #### Properties available for single Icon:
 * SVGText: the text of image in SVG format
@@ -67,12 +67,11 @@ At component level you can define:
 
 At SVGIconItem level you can define:
 * SVGText: the text of image in SVG format
-* SVGIconName (optional): a name associated to the icon (default the filename)
 * GrayScale: (default false) to apply grayscale color effect to the icon
 * FixedColor: (default inherit_color) to apply a single fixed color to the icon
-* Images[Index]
-* Names[Index]
-* Count: of icons into ImageList
+* IconName (optional): a name associated to the icon (default the filename)
+
+Name and Category are also available for SVGIconItem, but the only property stored is IconName (Category + \ + Name).
 
 ### Methods
 **Method available for single Icon:**
