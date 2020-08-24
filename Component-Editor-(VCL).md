@@ -28,5 +28,5 @@ Use "Delete" button to delete the selected Icon, or use "Replace" button to repl
 
 ### Export icons to file
 
-Using "Export" button you can save a bitmap with all the icons of the ImageList, if you want to use them with a normal ImageList or for other scopes.
+Using "Export" button you can save a svg icons to files.
 
