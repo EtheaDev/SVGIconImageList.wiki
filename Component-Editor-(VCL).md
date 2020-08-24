@@ -14,6 +14,12 @@ At the center of the editor you can see a preview of the icons present in the co
 
 Using the splitters you can resize all the sections of the editor.
 
+### Setting global properties
+
+If you are editing an SVGIconImageList or a SVGIconVirtualImageList, you can also specify the size of the icons, or Width and Height, if they are different.
+
+In the "Global properties" panel, you can also change attributes that are applyed to all Icons: FixedColor, GrayScale and Opacity.
+
 ### Setting category to Icons
 
 If you want to apply a category to a set of Icons, multi-select them in the image viewer and click to "Set category..." button, then edit the category name and confirm to apply the value: the list of categories shows and auto-select the new category added.
@@ -40,3 +46,10 @@ You can also delete a single icon with the bottom button.
 
 Using "Export" button you can save a svg icons to files.
 
+### Editing Icon proprerties
+
+If you want, you can set FixedColor or GrayScale of a specific icon, that overrides the global value.
+
+### Editing SVG Text
+
+You can also edit directly the SVG Text of an Icon into the editor at the bottom: the changes are immediatly showed in the Icon image.
