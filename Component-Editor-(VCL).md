@@ -6,11 +6,19 @@ You can set the properties of an SVGIconImageList or an SVGIconImageCollection c
 In this figure you can see the advanced component editor for VCL version:
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg)
 
-At the top of the editor you can set the properties of your SVGIconImageList instance, like Size (Width and Height), Opacity and StoreAsText.
+At the top of the editor you can set the properties of your SVGIconImageList instance, like Size or Width and Height (if you are editing an SVGIconImageCollection this panel is not visible).
 
-At the center of the editor you can see a preview of the icons in the collection. Selecting an icon you can see the SVGIconItem properties like IconName and SVGText.
+At the left of the editor you can see the categories of the icons and select them to filter the view.
 
-Using the central splitter you can resize the SVGText Memo.
+At the center of the editor you can see a preview of the icons present in the collection, filtered by selected category. Selecting an icon you can see the SVGIconItem properties like IconName and SVGText at the bottom of the editor.
+
+Using the splitters you can resize all the sections of the editor.
+
+### Setting category to Icons
+
+If you want to apply a category to a set of Icons, multi-select them in the image viewer and click to "Set category..." button, then edit the category name and confirm to apply the value: the list of categories shows and auto-select the new category added.
+
+You can change the category of the icon also in the Category Edit, the press "Tab" to apply the value.
 
 ### Load multiple Icons from files
 
@@ -24,7 +32,9 @@ Using Drag-and-Drop, you can move icons prom a position to another...
 
 ### Delete or Replace Icons
 
-Use "Delete" button to delete the selected Icon, or use "Replace" button to replace with another file.
+Use "Delete" button at Image View level to delete all the selected Icons, or use "Replace" button to replace with another file.
+
+You can also delete a single icon with the bottom button.
 
 ### Export icons to file
 
