@@ -13,6 +13,9 @@
 
 Go to the [Index](Index) of the guide form complete support!
 
+### Choose your preferred engine
+There are two implementation: the pascal one based on Martin's work which is using GDI+ and the native Windows one which is using Direct2D﻿, as explained here
+
 ### Flexible as a VirtualImageList
 
 A single SVGIconImageList can draw icons in SVG format at any resolution as made by using a TVirtualImageList+TImageCollection.  The ImageList, placed on a form, scales automatically when DPI changes.
@@ -31,11 +34,10 @@ If you want a full support for High-DPI in a multi-form application on multi-mon
 | Width | Width | Same as TVirtualImageList |
 | (none) | Size | A simple way to setup Width and Height |
 | Images | Images | Same as TVirtualImageList | 
-| PreserveItems | (none) | not implemented |
 | Scaled | Scaled | Same as TVirtualImageList | 
-| (none) | Opacity | A simple way to set Opacity for all Images |
-| (none) | FixedColor | A simple way to set a fixed color for all Images |
-| (none) | GrayScale | A simple way to set all Images to Grayscale colors |   
+| (none) | Opacity | A simple way to set Opacity for all icons |
+| (none) | FixedColor | A simple way to set a fixed color for all icons |
+| (none) | GrayScale | A simple way to set all icons to grayscale colors |   
 
 The VCL components are compatible with Delphi versions starting from Delphi XE4 to actual version.
 
