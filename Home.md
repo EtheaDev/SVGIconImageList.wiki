@@ -24,30 +24,9 @@ Go to the [Index](Index) of the guide form complete support!
 ### Choose your preferred engine
 There are two implementation: the pascal one based on Martin's work which is using GDI+ and the native Windows one which is using Direct2D﻿, as explained [here.](Choise-of-Factories-(Direct-2D-or-GDI-))
 
-### Flexible as a VirtualImageList
+### Delphi versions supported
 
-A single SVGIconImageList can draw icons in SVG format at any resolution as made by using a TVirtualImageList+TImageCollection.  The ImageList, placed on a form, scales automatically when DPI changes.
-
-If you want a full support for High-DPI in a multi-form application on multi-monitors, you must use a single TSVGIconImageCollection into a centralized resource (like a Datamodule) and add a TSVGVirtualImageList (connected to this Collection) on every form of your app.
-
-| TVirtualImageList | TSVGIconVirtualImageList | Differences | 
-| ------------- | ------------- |-|
-| TImageCollection | TSVGIconImageCollection | Collection of source images. |
-| AutoFill  | (none) | ImageList is always filled with all the Icons of the Collection |
-| AutoFillMode  | GrayScale | AutoFill=afmDisabled is equivalent to GrayScale property|
-| DisabledGrayScale | DisabledGrayScale | Same as TVirtualImageList |
-| DisabledOpacity | DisabledOpacity | Same as TVirtualImageList |
-| DisableSuffix | (none) | not implemented |
-| Height | Height | Same as TVirtualImageList |
-| Width | Width | Same as TVirtualImageList |
-| (none) | Size | A simple way to setup Width and Height |
-| Images | Images | Same as TVirtualImageList | 
-| Scaled | Scaled | Same as TVirtualImageList | 
-| (none) | Opacity | A simple way to set Opacity for all icons |
-| (none) | FixedColor | A simple way to set a fixed color for all icons |
-| (none) | GrayScale | A simple way to set all icons to grayscale colors |   
-
-The VCL components are compatible with Delphi versions starting from Delphi XE4 to actual version.
+The VCL components are compatible with Delphi versions starting from Delphi XE6 to actual version.
 
 The FMX components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Now the only platform supported is Windows!
 
