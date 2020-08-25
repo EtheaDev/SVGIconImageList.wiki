@@ -14,7 +14,7 @@
 Go to the [Index](Index) of the guide form complete support!
 
 ### Choose your preferred engine
-There are two implementation: the pascal one based on Martin's work which is using GDI+ and the native Windows one which is using Direct2D﻿, as explained here
+There are two implementation: the pascal one based on Martin's work which is using GDI+ and the native Windows one which is using Direct2D﻿, as explained [here.](Choise-of-Factories-(Direct-2D-or-GDI-))
 
 ### Flexible as a VirtualImageList
 
