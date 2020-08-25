@@ -15,7 +15,7 @@ TVirtualImageList (available from D10.3) and TSVGIconVirtualImageList both use i
 
 Although TVirtualImageList does not have the FixedColor, GrayScale and Opacity properties, these properties exist at the TSVGIconImageCollection and they would be reflected on the linked TVirtualImageList.
 
-We we advise TSVGIconVirtualImageList is of use, only for versions of Delphi before 10.3 (except if you want to mix styles, which as discussed makes no sense). For recent versions of Delphi the recommended combination should be TSVGIconImageCollection+ TVirtualImageList. Don't forget also the importance of PreserveItems when you have a large ImageCollection with many linked Actions. Without this property everytime you add or remove an icon in the collection, you have to check and change the ImageIndex of all the Actions.
+We advise that TSVGIconVirtualImageList should be used only for versions of Delphi before 10.3. For recent versions of Delphi the recommended combination should be TSVGIconImageCollection + TVirtualImageList. Don't forget also the importance of PreserveItems when you have a large ImageCollection with many linked Actions. Without setting this property to "True", everytime you add or remove an icon in the collection, you have to check and change the ImageIndex of all the Actions.
 
 ### Index help guide
 
