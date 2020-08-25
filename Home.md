@@ -86,4 +86,4 @@ Licensed under the [Apache License, Version 2.0](http://www.apache.org/licenses/
 
 ## Contributors
 
-Any contribution is welcome!
+We want to thanks **Vincent Parrett** and **Kyriakos Vlahos** for their great contribution to this project!
