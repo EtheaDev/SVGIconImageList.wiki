@@ -96,7 +96,8 @@ TSVGIconImage is a VCL component for Delphi derived from TCustomControl componen
 ### Properties
 
 * ImageList: the connected SVGIconImageList
-* DoubleBuffered: default True
+* DoubleBuffered
+* ParentDoubleBuffered
 * ImageIndex: the index of the Image
 * SVG: the TSVG object inside
 * SVGText: SVG text (alternative to ImageList + ImageIndex)
