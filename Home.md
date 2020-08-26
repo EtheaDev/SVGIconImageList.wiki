@@ -44,7 +44,7 @@ This image shows the component editor and the Demo (FMX version)
 
 ## Quick overview of SVGIconImageList VCL Version ##
 
-Use the [advanced Component Editor (VLC)](Component-Editor-(VCL)) to easily create your SVG Icons, loading from files or settings SVGText property:
+Use the [advanced Component Editor (VLC)](Component-Editor-(VCL)) to easily create your SVG Icons, loading from files or settings SVGText property. You can also define categories for icons.
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg)
 
