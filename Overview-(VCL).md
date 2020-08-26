@@ -89,14 +89,16 @@ Name and Category are also available for SVGIconItem, but the only property stor
 At design time is very easy to build the Icons using [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
 
 ## TSVGIconImage
-TSVGIconImage is a VCL component for Delphi derived from TGraphicControl component, that shows a single SVG icon (Scalable Vector Graphics) from the SVGIconImageList connected.
+TSVGIconImage is a VCL component for Delphi derived from TCustomControl component, that shows a single SVG icon (Scalable Vector Graphics) from the SVGIconImageList connected, with DoubleBuffer support.
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png)
 
 ### Properties
 
 * ImageList: the connected SVGIconImageList
+* DoubleBuffered: default True
 * ImageIndex: the index of the Image
 * SVG: the TSVG object inside
+* SVGText: SVG text (alternative to ImageList + ImageIndex)
 
 Look how to use those components with the [Demo Project (VCL)](Demo-(VCL))
