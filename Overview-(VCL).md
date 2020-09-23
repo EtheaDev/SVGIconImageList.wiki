@@ -16,6 +16,8 @@ At component level you can define:
 * Scaled: (from Delphi 10.3)
 * GrayScale: (default false) to apply grayscale color effect to any icon of the collection
 * FixedColor: (TColor: default clDefault) to apply a single fixed color to any icon of the collection
+* AntialiasColor: (default clBtnFace): to define the color for Antialias when a Bitmap is requested
+
 #### Access to image collection:
 * Images[Index]: TSVG
 * Names[Index]: string
@@ -39,6 +41,7 @@ TSVGImageCollection is a VCL component for Delphi that contains a list of TSVGIc
 * SVGIconName (optional): a name associated to the icon (default the filename)
 * GrayScale: (default false) to apply grayscale color effect to the icon
 * FixedColor: (TColor: default clDefault) to apply a single fixed color to the Icon
+* AntialiasColor: (default clBtnFace): to define the color for Antialias when a Bitmap is requested
 
 ### Methods
 * Add
@@ -64,12 +67,14 @@ At component level you can define:
 * Scaled: (from Delphi 10.3)
 * GrayScale: (default false) to apply grayscale color effect to any icon of the collection
 * FixedColor: (default inherit_color) to apply a single fixed color to any icon of the collection
+* AntialiasColor: (default clBtnFace): to define the color for Antialias when a Bitmap is requested
 
 At SVGIconItem level you can define:
 * SVGText: the text of image in SVG format
 * GrayScale: (default false) to apply grayscale color effect to the icon
 * FixedColor: (default inherit_color) to apply a single fixed color to the icon
 * IconName (optional): a name associated to the icon (default the filename)
+* AntialiasColor: (default clBtnFace): to define the color for Antialias when a Bitmap is requested
 
 Name and Category are also available for SVGIconItem, but the only property stored is IconName (Category + \ + Name).
 
