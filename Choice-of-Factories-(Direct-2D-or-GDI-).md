@@ -22,9 +22,7 @@ TSVG supports pretty much the same elements and attributes as Direct2D with one 
 
 ## Performance
 
-For small SVG files that you typically find in user interfaces there is not much difference betweent the three and either of them should be adequate.  
-
-This table shows the performance of the three rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 48x48 pixels.
+For small SVG files that you typically find in user interfaces there is not much difference betweent the three and either of them should be adequate. This table shows the performance of the three rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 48x48 pixels.
 
 Count | Icon set        |     D2D |   Cairo |    TSVG |  D2D | Cairo | TSVG |
   --: | :--             |     --: |     --: |     --: |  --: |   --: |  --: |
