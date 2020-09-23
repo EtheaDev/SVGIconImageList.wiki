@@ -106,5 +106,7 @@ TSVGIconImage is a VCL component for Delphi derived from TCustomControl componen
 * ImageIndex: the index of the Image
 * SVG: the TSVG object inside
 * SVGText: SVG text (alternative to ImageList + ImageIndex)
+* GrayScale: (default false) to apply grayscale color effect to the image
+* FixedColor: (TColor: default clDefault) to apply a single fixed color to the image
 
 Look how to use those components with the [Demo Project (VCL)](Demo-(VCL))
