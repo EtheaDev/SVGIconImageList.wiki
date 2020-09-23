@@ -22,7 +22,7 @@ We advise that TSVGIconVirtualImageList should be used only for versions of Delp
 Go to the [Index](Index) of the guide form complete support!
 
 ### Choose your preferred engine
-There are two implementation: the pascal one based on Martin's work which is using GDI+ and the native Windows one which is using Direct2D﻿, as explained [here.](Choice-of-Factories-(Direct-2D-or-GDI-))
+There are three implementation: the "Delphi one" based on Martin's work which is using GDI+, the native Windows one which is using Direct2D or the new "Cairo" wrapper, as explained [here.](Choice-of-Factories-(Direct-2D-or-GDI-))
 
 ### Delphi versions supported
 
