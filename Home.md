@@ -9,6 +9,20 @@
 | ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png) | **TSVGIconImage** is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...) |
 | ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png) | **TSVGIconImageList** is an extended ImageList for Delphi (VCL+FMX) with an embedded SVG image collection: **the VCL component is deprecated**, we recommend to use SVGIconImageCollection + SVGIconVirtualImageList also for older Delphi versions! |
 
+## Installation
+
+Clone repository, open Package Group "SVGIconImageGroupPackages.groupproj" of your Delphi version located in: SVGIconImageList\Packages\DXXX.
+
+Build RunTime package: SVGIconImageList_DXXX
+
+Install DesignTime package: dclSVGIconImageList_DXXX
+
+**Remember to add those folders to Search Path:**
+
+_{InstallDir}\Source_
+
+_{InstallDir}\Svg_
+
 ## Very important notice:
 
 **TVirtualImageList** (available from D10.3) and **TSVGIconVirtualImageList** both use images from **TSVGIconImageCollection**. An important difference is that native **TVirtualImageList** may use and create only a subset of the images in the collection, whereas TSVGIconVirtualImageList creates all images of the collection everytime it is needed (e,g. DPI change), which is slower and consumes more memory.
@@ -77,14 +91,6 @@ The [FMX Demo](Demo-(FMX)) is located into specific Delphi version folder: Demo\
 With the demo you can see the icons at different dimension, into ListBoxitems, and into different TGliph with perfect rescaling of icons. You can apply GrayScale effect or Fixed Color Effect.
 
 Those Demos uses a sample of free SVG Icons from "Icons8", stored into Demo/flat-color-icons folder.
-
-## Installation
-
-Clone repository, open Package Group "SVGIconImageGroupPackages.groupproj" of your Delphi version located in: SVGIconImageList\Packages\DXXX.
-
-Build RunTime package: SVGIconImageList_DXXX
-
-Install DesignTime package: dclSVGIconImageList_DXXX
 
 ## License
 
