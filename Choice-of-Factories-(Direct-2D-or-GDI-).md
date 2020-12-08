@@ -32,7 +32,7 @@ Count | Icon set        |    TSVG |     D2D |   Cairo | TSVG |  D2D | Cairo |
 
 As you can see, the three engines perform differently depending on the icons and their complexity, but the native TSVG implementation is the best implementation, thank's to many performances changes to pascal code!
 
-But for handling large and complex SVG files such as the cowboy.svg in the Demo\svg_examples directory (367 KBs), Direct2D or Cairo has a clear edge. Direct2D can optionally use GPU support (see below), which might help when you deal with large SVG files.
+Cairo though may offer better svg standards support and may be able to render more accurately certain complex svg's.
 
 ## Default SVG factory
 
