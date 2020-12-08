@@ -22,15 +22,15 @@ TSVG supports pretty much the same elements and attributes as Direct2D with one 
 
 ## Performance
 
-For small SVG files that you typically find in user interfaces there is not much difference betweent the three and either of them should be adequate. This table shows the performance of the three rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 48x48 pixels.
+This table shows the performance of the three rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 32x32 pixels.
 
-Count | Icon set        |     D2D |   Cairo |    TSVG |  D2D | Cairo | TSVG |
-  --: | :--             |     --: |     --: |     --: |  --: |   --: |  --: |
- 996  | Font-Awesome    |  1469ms |  1218ms |  1470ms | 121% |  100% | 121% |
- 655  | Papirus         |  1219ms |  1656ms |  1890ms | 100% |  136% | 155% |
-5366  | Material-Design | 12016ms |  9594ms | 10531ms | 125% |  100% | 110% |
+Count | Icon set        |    TSVG |     D2D |   Cairo | TSVG |  D2D | Cairo |
+  --: | :--             |     --: |     --: |     --: |  --: |  --: |   --: |
+ 997  | Font-Awesome    |  1219ms |  1093ms |  2250ms | 111% | 100% |  205% |
+ 655  | Papirus         |   812ms |  1078ms |  3594ms | 100% | 132% |  442% |
+5366  | Material-Design |  5953ms |  8922ms |  9156ms | 100% | 149% |  153% |
 
-As you can see, the three engines perform differently depending on the icons and their complexity. There's no clear favourite.
+As you can see, the three engines perform differently depending on the icons and their complexity, but the native TSVG implementation is the best implementation, thank's to many performances changes to pascal code!
 
 But for handling large and complex SVG files such as the cowboy.svg in the Demo\svg_examples directory (367 KBs), Direct2D or Cairo has a clear edge. Direct2D can optionally use GPU support (see below), which might help when you deal with large SVG files.
 
