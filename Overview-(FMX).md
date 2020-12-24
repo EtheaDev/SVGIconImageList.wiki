@@ -10,9 +10,11 @@ The Component is available at "Ethea" page, after installing the run-time and de
 Into component TSVGIconImageListFMX you can define:
 * AutoSizeBitmaps (default true) to obtain "dynamic" Bitmaps scaled for the requested components. If AutoSizeBitmaps is false it's possibile to build "static" Bitmaps with different Scale factors, as a normal ImageList that uses bitmap files.
 * Size (default 32) to set the same Size for all the icons in the Source Collection, if you don't use the AutoSizeBitmaps option.
+* Width and Height, to set a different aspect-ratio for all the icons in the Source Collection.
 * Opacity (default Opacity for any source Items)
 * GrayScale: (default false) to apply grayscale color effect to any icon of the collection
 * FixedColor: (default inherit_color) to apply a single fixed color to any icon of the collection
+* Zoom: (default 100) to apply a zoom factor to the size of the icons
 
 At TSVGIconSourceItem level you can define, for each source item of the ImageList:
 * SVGText: SVG value in text format
@@ -39,6 +41,8 @@ if you want, you can also use specific values, different from default in ImageLi
 Setting "Opacity" updates all attributes of any source item with no specific value assigned.
 
 Setting "Size" (or Width and Height) resize all Icons at the new size (not used when AutoResizeBitmap is True)
+
+Setting "Zoom" resize all Icons with a zoom factor (from 10 to 100): by default zoom factor is 100.
 
 ### Advanced Component Editor
 At design time is very easy to build the Icons using the * [The Advanced Component Editor](Component-Editor-(FMX)) supplied with the component.
