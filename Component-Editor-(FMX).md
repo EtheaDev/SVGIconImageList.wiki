@@ -7,13 +7,23 @@ In this figure you can see the advanced component editor for FMX version of SVGI
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditorFMX.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditorFMX.jpg)
 
-At the top of the editor you can set the properties of your SVGIconImageList instance: the Size property is used only if you don't use the AutoResizeBitmap option.
+At the top-left of the editor you can set the properties of your SVGIconImageList instance: the Size property is used only if you don't use the AutoResizeBitmap option. 
 
-AutoResizeBitmap option give to any components that required a bitmap of the Icon Font to get a perfect resized bitmap of the requested dimensions.
+The Width and Height properties are useful if you want to change the aspect ratio (width/height) of all of your icons.
+
+The Zoom property is useful if you want to reduce the dimensions of all of your icons.
+
+AutoResizeBitmap option give to any components that required a bitmap of the SVG Icon to get a perfect resized bitmap of the requested dimensions.
+
+GrayScale option apply a gray color to all of your Icons.
+
+FixedColor property apply a specific color to all of your Icons.
 
 ## Source and Destination Collections synchronized ##
 A big advantage when you use the component editor is that the Source and the Destination collections of the ImageList are always syncronized, one-by-one, so you can easily build your collection of icons, simply Adding/Insering or Deleting the icons in the editor.
 
-At the center of the editor you can see a preview of the icons in the collection. Selecting an icon you can see the properties of the Source item and change it. When you change the IconName of the Source also the Destination acquire the same name.
+At the center of the editor you can see a preview of the icons in the collection. 
+
+Selecting an icon you can see the properties of the Source item and change it. When you change the IconName of the Source also the Destination acquire the same name.
 
 In the "Memo" you can see the SVGText of the icon: using the splitter you can enlarge the view of the text inside.
