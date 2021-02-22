@@ -53,3 +53,8 @@ If you want, you can set FixedColor or GrayScale of a specific icon, that overri
 ### Editing SVG Text
 
 You can also edit directly the SVG Text of an Icon into the editor at the bottom: the changes are immediatly showed in the Icon image.
+
+### Export Icon to PNG files
+
+You can also export a single SVG icon to multiple PNG files with different resolutions, using "Export PNG" button:
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ExportToPNG.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ExportToPNG.jpg)
