@@ -20,10 +20,10 @@ GrayScale option apply a gray color to all of your Icons.
 FixedColor property apply a specific color to all of your Icons.
 
 ## Source and Destination Collections synchronized ##
-A big advantage when you use the component editor is that the Source and the Destination collections of the ImageList are always syncronized, one-by-one, so you can easily build your collection of icons, simply Adding/Insering or Deleting the icons in the editor.
+A big advantage when you use the component editor is that the Source and the Destination collections of the ImageList are always syncronized, one-by-one, so you can easily build your collection of icons, simply Adding/Inserting or Deleting the icons in the editor.
 
 At the center of the editor you can see a preview of the icons in the collection. 
 
-Selecting an icon you can see the properties of the Source item and change it. When you change the IconName of the Source also the Destination acquire the same name.
+**Selecting an icon you can see the properties of the Source item and change it. When you change the IconName of the Source also the Destination acquire the same name.**
 
 In the "Memo" you can see the SVGText of the icon: using the splitter you can enlarge the view of the text inside.
