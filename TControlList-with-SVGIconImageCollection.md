@@ -1,4 +1,4 @@
-**VCL TControlList with SVGIconImageCollection Demo**
+# VCL TControlList with SVGIconImageCollection
 
 Embarcadero, in 10.4.2 version, has introduced in the VCL library a new flexible and virtualized list control: **TControlList**
 
@@ -8,13 +8,14 @@ The idea behind this control is to offer a new modern looking VCL control offeri
 
 for more information read [this article...](https://blogs.embarcadero.com/two-new-vcl-controls-coming-in-rad-studio-10-4-2/)
 
-**TControlList and SVGIconImageCollection**
+## TControlList and SVGIconImageCollection Demo
 
-The SVG Icon ImageCollection component inherits from TImageCollection, so you can use it through the TVirtualImage component.
+The **TSVGIconImageCollection** component inherits from TImageCollection, so you can use it with the **TVirtualImage** component.
 
-By placing a TVirtualImage inside a TControlList it is possible to use SVG icons with this new component.
+By placing a TVirtualImage inside a **TControlList** it is possible to use SVG icons with this new component.
 
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ControlListDemo.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ControlListDemo.png)
 
 A simple Demo is available which shows how it works into into:
 
-SVGIconImageList\Demo\D10_4\SVGIconImageCollectionIntoControlList.dpr
+`SVGIconImageList\Demo\D10_4\SVGIconImageCollectionIntoControlList.dpr`
