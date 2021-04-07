@@ -31,7 +31,7 @@ Although TVirtualImageList does not have the FixedColor, GrayScale and Opacity p
 
 We advise that TSVGIconVirtualImageList should be used only for versions of Delphi before 10.3.
 
-From D10.3 version, the **TSVGIconImageCollection** inherits from TCustomImageCollection, so you can also use it with the TVirtualImage component and place SVG icons into the new TControlList component (available from Delphi 10.4.2).
+From D10.3 version, the **TSVGIconImageCollection** inherits from TCustomImageCollection, so you can also use it with the TVirtualImage component and place SVG icons into the new TControlList component (available from Delphi 10.4.2), as explained here...
 
 ### Index help guide
 
