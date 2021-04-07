@@ -19,3 +19,15 @@ By placing a TVirtualImage inside a **TControlList** it is possible to use SVG i
 A simple Demo is available which shows how it works into into:
 
 `SVGIconImageList\Demo\D10_4\SVGIconImageCollectionIntoControlList.dpr`
+
+the demo shows how to set the image at run-time into the ControlListBeforeDrawItem event handler:
+
+```Delphi
+procedure TControlListMainForm.ControlListBeforeDrawItem(AIndex: Integer; ACanvas: TCanvas;
+  ARect: TRect; AState: TOwnerDrawState);
+begin
+  VirtualImage1.ImageIndex := AIndex;
+  Label2.Caption := SVGIconImageCollection.SVGIconItems[AIndex].Name;
+  Label1.Caption := SVGIconImageCollection.SVGIconItems[AIndex].SVGText;
+end;
+```
