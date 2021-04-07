@@ -15,4 +15,5 @@
 * Deploy of the application
   * [Deploy VCL](Deploy-VCL)
   * [Deploy FMX](Deploy-FMX)
+* [The SVGIconExplorer](SVGIconExplorer)
 * [FAQ](FAQ)
