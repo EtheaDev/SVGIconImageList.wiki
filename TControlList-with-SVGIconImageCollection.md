@@ -16,7 +16,7 @@ By placing a TVirtualImage inside a **TControlList** it is possible to use SVG i
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ControlListDemo.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ControlListDemo.png)
 
-A simple Demo is available which shows how it works into into:
+A simple Demo is available which shows how it works into:
 
 `SVGIconImageList\Demo\D10_4\SVGIconImageCollectionIntoControlList.dpr`
 
