@@ -4,9 +4,9 @@ SVGIconImageList provides four alternative ways of parsing and displaying SVG fi
 
 You can choose two native Delphi implementations (working with VCL and FMX):
 
-1. Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+,
+1. Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+ (FMX only in Windows)
 
-2. Delphi Image32: the new implementatio, using Image32 library by Angus Johnson
+2. Delphi Image32: the new implementatio, using Image32 library by Angus Johnson (FMX for Windows, Android and iOS)
 
 3. or choose a wrapper to the "Cairo" library (written in C) that work only with VCL on Windows.
 
