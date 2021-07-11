@@ -1,5 +1,5 @@
 ## Index
-* [Choice of Factories](Choice-of-Factories-(Direct-2D-or-GDI-))
+* [Choice of Factories](Choice-of-Factories)
 * [Overview of the VCL component](Overview-(VCL))
   * [Usage of the component](Usage-(VCL))
   * [The Advanced Component Editor](Component-Editor-(VCL))
