@@ -16,17 +16,17 @@ You can choose two native Delphi implementations (working with VCL and FMX):
 
 If you want to compare the four factories you can use the project Demo\SVGViewer\SvgViewer.dpr and look at the resulting rendered images by the engines:
 
-![SVGViewer demo](https://github.com/EtheaDev/SVGIconImageList/Demo/Images/SVGViewer_example.jpg)
+![SVGViewer demo](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGViewer_example.jpg)
 
 ### Support for SVG elements and presentation attributes
+
+Delphi Image32 is the most complete library that supports more features not supported into TSVG, like blur, gradient, merge, drop-shadow, markers, simbol, pattern, subpixels, so it's the default choice.
 
 You can see the supported SVG elements and attributes supported by Direct2D [here](https://docs.microsoft.com/en-us/windows/win32/direct2d/svg-support).  The most notable ommission are:
 - the **text element**.  You can work around this by [converting the text elements in your SVGs to paths](https://www.youtube.com/watch?v=_01Jdvr7eXI) using software such [Inkscape](https://www.youtube.com/watch?v=_01Jdvr7eXI).
 - **style sheets** and the **class** attribute: see https://docs.microsoft.com/en-us/windows/win32/direct2d/svg-support.
 
 Delphi TSVG supports pretty much the same elements and attributes as Direct2D with one or two exceptions and it supports the text, textpath, style sheets and class elements.  A lot a effort has been invested in improving the TSVG fidelity and accuracy in parsing and rendering SVG files, but it may not yet be at the same level as the Direct2D one.
-
-Delphi Image32 is the most complete library that supports more features not supported into TSVG, like blur, gradient, merge, drop-shadow, markers, simbol, pattern, subpixels.
 
 ## Performance
 
