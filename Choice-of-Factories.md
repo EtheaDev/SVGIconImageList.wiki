@@ -1,18 +1,22 @@
-# Choice of SVG Factories (Delphi TSVG, Delphi Image32, Direct2D wrapper or Cairo wrapper)
+# Choice of SVG Factories (Delphi Image32, Delphi TSVG, Direct2D wrapper or Cairo wrapper)
 
 SVGIconImageList provides four alternative ways of parsing and displaying SVG files:
 
 You can choose two native Delphi implementations (working with VCL and FMX):
 
-1. Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+ (FMX only in Windows)
+1. Delphi Image32 (default): the new implementation, using Image32 library by Angus Johnson (FMX for Windows, Android and iOS)
 
-2. Delphi Image32: the new implementatio, using Image32 library by Angus Johnson (FMX for Windows, Android and iOS)
+2. Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+ (FMX only in Windows)
 
 3. or choose a wrapper to the "Cairo" library (written in C) that work only with VCL on Windows.
 
 4. Then, it's possibile to "prefer" a native [Windows SVG support](https://docs.microsoft.com/en-us/windows/win32/direct2d/svg-support) which is based on **Direct2D**, written by Kiriakos Vlahos. This is only available in Windows 10 with the Creators Update: if not present the library uses one of the first three choice (TSVG or Image32 or Cairo).
 
-## Comparison of the three factories
+## Comparison of the four factories
+
+If you want to compare the four factories you can use the project Demo\SVGViewer\SvgViewer.dpr and look at the resulting rendered images by the engines:
+
+![SVGViewer demo](https://github.com/EtheaDev/SVGIconImageList/Demo/Images/SVGViewer_example.jpg)
 
 ### Support for SVG elements and presentation attributes
 
