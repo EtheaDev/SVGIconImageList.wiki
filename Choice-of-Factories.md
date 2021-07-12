@@ -23,7 +23,9 @@ If you want to compare the four factories you can use the project Demo\SVGViewer
 Delphi Image32 is the most complete library that supports more features not supported into TSVG, like blur, gradient, merge, drop-shadow, markers, simbol, pattern, subpixels, so it's the default choice.
 
 You can see the supported SVG elements and attributes supported by Direct2D [here](https://docs.microsoft.com/en-us/windows/win32/direct2d/svg-support).  The most notable ommission are:
+
 - the **text element**.  You can work around this by [converting the text elements in your SVGs to paths](https://www.youtube.com/watch?v=_01Jdvr7eXI) using software such [Inkscape](https://www.youtube.com/watch?v=_01Jdvr7eXI).
+
 - **style sheets** and the **class** attribute: see https://docs.microsoft.com/en-us/windows/win32/direct2d/svg-support.
 
 Delphi TSVG supports pretty much the same elements and attributes as Direct2D with one or two exceptions and it supports the text, textpath, style sheets and class elements.  A lot a effort has been invested in improving the TSVG fidelity and accuracy in parsing and rendering SVG files, but it may not yet be at the same level as the Direct2D one.
@@ -38,7 +40,7 @@ Count | Icon set        |    TSVG | Image32 |    D2D |   Cairo |
  654  | Papirus         |   547ms |   781ms |  547ms |   891ms | 
 5366  | Material-Design |  5031ms |  5094ms | 6531ms |  5828ms | 
 
-As you can see, the four engines perform differently depending on the icons and their complexity, but the two native Delphi implementation are the best.
+As you can see, the four engines perform differently depending on the icons and their complexity, but the two native Delphi implementation are the best. Notice that Image32 and Cairo are the only engines capable of rendering blur effect (that is always slow to calculate): this is the reason of "slow" performance to rendere Papirus icons that contains blur effect.
 
 ## Default SVG factory
 
