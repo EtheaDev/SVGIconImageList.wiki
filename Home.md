@@ -41,9 +41,9 @@ From D10.3 version, the **TSVGIconImageCollection** inherits from TCustomImageCo
 
 Go to the [Index](Index) of the guide form complete support!
 
-### New in version 2.3: four SVG engines available and Android+iOS support!
+## New in version 2.3: four SVG engines available and Android+iOS support!
 
-There are four implementation: 
+There are four "engines" implementation: 
 
 - Delphi Image32 (default): the new implementatio, using Image32 library by Angus Johnson
 
