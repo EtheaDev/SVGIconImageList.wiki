@@ -23,6 +23,10 @@ _{InstallDir}\Source_
 
 _{InstallDir}\Svg_
 
+_{InstallDir}\Image32\Source_
+
+_{InstallDir}\Image32\Source\Image32_SVG_
+
 ## Very important notice:
 
 **TVirtualImageList** (available from D10.3) and **TSVGIconVirtualImageList** both use images from **TSVGIconImageCollection**. An important difference is that native **TVirtualImageList** may use and create only a subset of the images in the collection, whereas TSVGIconVirtualImageList creates all images of the collection everytime it is needed (e,g. DPI change), which is slower and consumes more memory.
@@ -37,8 +41,33 @@ From D10.3 version, the **TSVGIconImageCollection** inherits from TCustomImageCo
 
 Go to the [Index](Index) of the guide form complete support!
 
-### Choose your preferred engine
-There are three implementation: the "Delphi one" based on Martin's work which is using GDI+, the native Windows one which is using Direct2D or the new "Cairo" wrapper, as explained [here.](Choice-of-Factories)
+### New in version 2.3: four SVG engines available and Android+iOS support!
+
+There are four implementation: 
+
+- Delphi Image32 (default): the new implementatio, using Image32 library by Angus Johnson
+
+- Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+
+
+- A wrapper to the native Windows Direct2D implementation 
+
+- A wrapper to the "Cairo" library (written in C)
+
+## Performance comparison
+
+This table shows the performance of the four rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 32x32 pixels.
+
+Count | Icon set        |    TSVG | Image32 |    D2D |   Cairo | 
+  --: | :--             |     --: |     --: |    --: |     --: | 
+ 997  | Font-Awesome    |   453ms |   453ms |  672ms |   516ms | 
+ 654  | Papirus         |   547ms |   781ms<sup>(1)</sup> |  547ms |   891ms<sup>(1)</sup> | 
+5366  | Material-Design |  5031ms |  5094ms | 6531ms |  5828ms | 
+
+As you can see, the four engines perform differently depending on the icons and their complexity, but the two native Delphi implementation are the best.
+
+<sup>(1)</sup>Notice that Image32 and Cairo are the only engines capable of rendering blur effect (that is always slow to calculate): this is the reason of "slow" performance to render Papirus icons that contains blur effect.
+
+### Available from Delphi XE3 to Delphi 10.4 (32bit and 64bit platforms)
 
 ### Delphi versions supported
 
@@ -98,6 +127,26 @@ Those Demos uses a sample of free SVG Icons from "Icons8", stored into Demo/flat
 
 Licensed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0), (the "License")
 
-## Contributors
+### THANKS TO
 
-We want to thanks **Vincent Parrett** and **Kyriakos Vlahos** for their great contribution to this project!
+These components use the followin libraries:
+
+- SVG library by Martin Walter (Original version (c) 2005, 2008) with license:  
+  Use of this file is permitted for commercial and non-commercial. Use, as long as the author is credited.  
+  home page: <http://www.mwcs.de>  email: martin.walter@mwcs.de  
+  This library is included in the svg folder of this project.
+- Cairo Delphi headers by [Henri Gourvest](https://github.com/kobi1970/delphignomevectorgraphic)
+  These files are included in the cairo folder of this project.
+- Cairo librsvg dlls by [DJMaster](http://www.djmaster.com/)
+  These files are included in the cairo/dlls folder of this project.
+- Image32 library by [Angus Johnson](http://www.angusj.com/delphi/image32/Docs/_Body.htm)
+  These files are included in the Image32/Source and Image32/source/Image32_SVG folders
+
+Many thanks to **Vincent Parrett** and **Kiriakos Vlahos** for their great contibution.
+
+**TSVGIconImageList** and **TSVGIconImage** are similar to **TSVGImageList** and **TSVGImage** included into project: [https://github.com/ekot1/DelphiSVG.git](https://github.com/ekot1/DelphiSVG.git)
+but those versions are more efficient in performances, with many fixes added, plus some features like SVGText property, store icons in Text format into dfm, GrayScale and FixedColor, VirtualImageList support and more...
+
+**TSVGIconImageListFMX** and **TSVGIconImageFMX** are similar to **TIconFontsImageListFMX** and **TIconFontsImage** included into similar project made by Ethea for Icon Fonts: [https://github.com/EtheaDev/IconFontsImageList](https://github.com/EtheaDev/IconFontsImageList)
+
+
