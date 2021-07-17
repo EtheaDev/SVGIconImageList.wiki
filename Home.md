@@ -43,7 +43,7 @@ Go to the [Index](Index) of the guide form complete support!
 
 ## New in version 2.3: four SVG engines available and Android+iOS support!
 
-There are four "engines" implementation: 
+There are four "SVG engines" implementation: 
 
 - Delphi Image32 (default): the new implementatio, using Image32 library by Angus Johnson
 
@@ -52,6 +52,8 @@ There are four "engines" implementation:
 - A wrapper to the native Windows Direct2D implementation 
 
 - A wrapper to the "Cairo" library (written in C)
+
+You can read more details [here.](Choice-of-Factories)
 
 ## Performance comparison
 
