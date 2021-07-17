@@ -1,4 +1,4 @@
-# Overview of the FMX components (Windows Platform)
+# Overview of the FMX components (Windows+Android+iOS platforms)
 
 ## TSVGIconImageList component
 TSVGIconImageList is an FMX component for Delphi derived from TCustomImageList component, that auto-build icons using a collection of TSVGIconSourceItem (derived from TCustomSourceItem) that uses a special TSVGIconMultiResBitmap (derived from TMultiResBitmap) to build bitmaps using Icon Fonts.
