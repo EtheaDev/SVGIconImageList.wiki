@@ -1,6 +1,6 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-### Actual official version 2.2.5 (VCL+FMX)
+### Actual official version 2.4.0 (VCL+FMX)
 
 | Component | Description |
 | - | - |
@@ -25,8 +25,6 @@ _{InstallDir}\Svg_
 
 _{InstallDir}\Image32\Source_
 
-_{InstallDir}\Image32\Source\Image32_SVG_
-
 ## Very important notice:
 
 **TVirtualImageList** (available from D10.3) and **TSVGIconVirtualImageList** both use images from **TSVGIconImageCollection**. An important difference is that native **TVirtualImageList** may use and create only a subset of the images in the collection, whereas TSVGIconVirtualImageList creates all images of the collection everytime it is needed (e,g. DPI change), which is slower and consumes more memory.
@@ -45,7 +43,7 @@ Go to the [Index](Index) of the guide form complete support!
 
 There are four "SVG engines" implementation: 
 
-- Delphi Image32 (default): the new implementatio, using Image32 library by Angus Johnson
+- Delphi Image32 (default): the new implementation, using Image32 library by Angus Johnson
 
 - Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+
 
