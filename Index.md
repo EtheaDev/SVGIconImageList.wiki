@@ -20,3 +20,4 @@
 * [The SVGShellExtensions](SVGShellExtensions)
 * [TControlList demo](TControlList-with-SVGIconImageCollection)
 * [FAQ](FAQ)
+* [Known issues](Known issues)
