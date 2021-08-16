@@ -1,5 +1,6 @@
 ## Index
 * [Choice of Factories](Choice-of-Factories)
+* [Use as "Virtual" image collection](Virtual-image-collection)
 * [Overview of the VCL component](Overview-(VCL))
   * [Usage of the component](Usage-(VCL))
   * [The Advanced Component Editor](Component-Editor-(VCL))
