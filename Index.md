@@ -16,5 +16,6 @@
   * [Deploy VCL](Deploy-VCL)
   * [Deploy FMX](Deploy-FMX)
 * [The SVGIconExplorer](SVGIconExplorer)
+* [The SVGShellExtensions](SVGShellExtensions)
 * [TControlList demo](TControlList-with-SVGIconImageCollection)
 * [FAQ](FAQ)
