@@ -21,8 +21,6 @@ Install DesignTime package: dclSVGIconImageList_DXXX
 
 _{InstallDir}\Source_
 
-_{InstallDir}\Svg_
-
 _{InstallDir}\Image32\Source_
 
 ## Very important notice:
