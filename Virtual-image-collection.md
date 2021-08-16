@@ -22,8 +22,10 @@ The major limitation of TImageCollection is a consequence it uses bitmap images 
 - you rely on “rescaling” algorithms when an icon size not matching those available in the collection is required;
 - you need to double the effort in order to provide the application with a light / dark theme mechanism. Furthermore, you may even need to provide several set of icons (of different color schemes) in order to match the actual VCL style selected by the user.
 
-### The solution? SVGIconImageCollection (and SVGIconVirtualImageList)
-Ypu can solve all of this problems using the components of this library because the TSVGIconImageCollection is fully compatible with TVirtualImageList.
+### The solution? SVGIconImageCollection + VirtualImageList
+
+You can solve all of this problems using the components of this library because the TSVGIconImageCollection is fully compatible with TVirtualImageList.
+
 If you are using an older version of Delphi, you can use the TSVGIconVirtualImageList instead of the native TVirtualImageList: an important difference is that TVirtualImageList may use and create only a subset of the images in the collection, whereas TSVGIconVirtualImageList creates all images of the collection everytime it is needed (e,g. DPI change), which is slower and consumes more memory: we advise that TSVGIconVirtualImageList should be used only for versions of Delphi before 10.3.
 
 Although TVirtualImageList does not have the FixedColor, GrayScale and Opacity properties, these properties exist at the TSVGIconImageCollection and they would be reflected on the linked TVirtualImageList.
