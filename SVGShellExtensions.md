@@ -1,8 +1,8 @@
 # The "SVGShellExtensions" project
 
-If you are working with SVG icons you can notice that the images are not visible into Windows Explorer. To show the "icon library" contained into a folder you can use the SVGShellExplorer project or you can install the [SVG Shell Extensions](https://github.com/EtheaDev/SVGShellExtensions) 
+If you are working with SVG icons you can notice that the images are not visible into Windows Explorer. To show the "icon library" contained into a folder you can compile and use the [the SVGIconExplorer](SVGIconExplorer) project or you can install the [SVG Shell Extensions]form (https://github.com/EtheaDev/SVGShellExtensions).
 
-Installing SVG Shell Extensions you can see your icons directly into Windows Explorer and you cam edit them using a powerful SVG Text Editor.
+After installation of SVG Shell Extensions, you can see your icons directly into Windows Explorer and you cam edit them using a powerful SVG Text Editor.
 
 ### SVG Preview panel and Thumbnail icons in action
 
