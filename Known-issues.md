@@ -1,0 +1,1 @@
+## TSvgIconImageCollection and Gettext
