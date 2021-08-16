@@ -5,4 +5,4 @@ Gettext for Delphi has two procedures `TranslateComponent` and `RetranslateCompo
 * You may want to acces the icon by name instead of by index, so you don't want the name to change.
 * Assigning the names of all icons at runtime causes a massive slowdown of the application during initialization. See https://github.com/EtheaDev/SVGIconImageList/issues/197#issuecomment-898416076.
 
-To solve this problem add `TP_GlobalIgnoreClass(TSVGIconImageCollection);` to your .dpr file before any forms are created or to the initialization section of any unit that is called before Gettext does it's magic.
+To solve this problem add `TP_GlobalIgnoreClass(TSVGIconImageCollection);` to your .dpr file before any forms are created or to the initialization section of any unit that is called before Gettext does it's magic. This excludes all TSVGIconImageCollections from translation.
