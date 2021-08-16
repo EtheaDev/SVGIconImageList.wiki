@@ -2,62 +2,43 @@
 
 ## Define component at design-time
 
-The SVGIconImageList component is very easy to use.
+The SVGIconImageCollection components is very easy to use: drop it into a "main" Datamodule and double-click on it to open the [The Advanced Component Editor](Component-Editor-(VCL)) to load your icons from files and fill the collection with the images that you want to use in your application.
 
-Before using it, collect the SVG Icons that you want to import into your applications.
+Then, on every form, drop a VirtualImageList (from Delphi 10.3) linked to the SVGIconImageCollection and add only the icons that you use in this form, defining the size in pixel.
 
-Drop the component into your Form or Datamodule, and define the size of the Icons in pixel (and optionally the Opacity value). 
-
-Then use [The Advanced Component Editor](Component-Editor-(VCL)) to load your icons from files and fill the ImageList.
-
-Notice that if you set True to StoreAsText, then the Icons are stored into dfm with SVGText instead of a Binary value of Images, so it's more easy to check the changes into the source of the Form/Datamodule:
+If you don't have VirtualImageList component because you are using an older Delphi version from 10.3 you can use the SVGIconVirtualImageList that works in a similar way of the VirtualImageList. 
 
 ```pascal
- object SVGIconImageList: TSVGIconImageList
+  object SVGIconImageCollection: TSVGIconImageCollection
     SVGIconItems = <
       item
-        IconName = 'businessman'
-        SVGText = 
-          '<svg version="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0' +
-          ' 48 48" enable-background="new 0 0 48 48">'#13#10'    <polygon fill="#' +
-          'FF9800" points="24,37 19,31 19,25 29,25 29,31"/>'#13#10'    <g fill="#' +
-          'FFA726">'#13#10'        <circle cx="33" cy="19" r="2"/>'#13#10'        <circ' +
-          'le cx="15" cy="19" r="2"/>'#13#10'    </g>'#13#10'    <path fill="#FFB74D" d' +
-          '="M33,13c0-7.6-18-5-18,0c0,1.1,0,5.9,0,7c0,5,4,9,9,9s9-4,9-9C33,' +
-          '18.9,33,14.1,33,13z"/>'#13#10'    <path fill="#424242" d="M24,4c-6.1,0' +
-          '-10,4.9-10,11c0,0.8,0,2.3,0,2.3l2,1.7v-5l12-4l4,4v5l2-1.7c0,0,0-' +
-          '1.5,0-2.3c0-4-1-8-6-9l-1-2 H24z"/>'#13#10'    <g fill="#784719">'#13#10'    ' +
-          '    <circle cx="28" cy="19" r="1"/>'#13#10'        <circle cx="20" cy=' +
-          '"19" r="1"/>'#13#10'    </g>'#13#10'    <polygon fill="#fff" points="24,43 1' +
-          '9,31 24,32 29,31"/>'#13#10'    <polygon fill="#D32F2F" points="23,35 2' +
-          '2.3,39.5 24,43.5 25.7,39.5 25,35 26,34 24,32 22,34"/>'#13#10'    <path' +
-          ' fill="#546E7A" d="M29,31L29,31l-5,12l-5-12c0,0-11,2-11,13h32C40' +
-          ',33,29,31,29,31z"/>'#13#10'</svg>'#13#10
-      end
-      item
-        IconName = 'businesswoman'
+        IconName = 'about'
         SVGText =
           '<svg version="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0' +
-          ' 48 48" enable-background="new 0 0 48 48">'#13#10'    <rect x="16" y="' +
-          '15" fill="#BF360C" width="16" height="18"/>'#13#10'    <path fill="#78' +
-          '909C" d="M40,44H8c0-11,11-13,11-13h10C29,31,40,33,40,44z"/>'#13#10'   ' +
-          ' <path fill="#FF9800" d="M24,37c-2.2,0-5-6-5-6v-6h10v6C29,31,26.' +
-          '2,37,24,37z"/>'#13#10'    <path fill="#FFB74D" d="M33,14c0-7.6-18-5-18' +
-          ',0c0,1.1,0,5.9,0,7c0,5,4,9,9,9s9-4,9-9C33,19.9,33,15.1,33,14z"/>' +
-          #13#10'    <path fill="#FF5722" d="M24,4C17.9,4,9,7.4,9,27.3l7,4.7V19' +
-          'l12-7l4,5v15l7-6c0-4-0.7-20-11-20l-1-2H24z"/>'#13#10'    <path fill="#' +
-          'FFB74D" d="M24,38c-4.4,0-5-7-5-7s2.5,4,5,4s5-4,5-4S28.4,38,24,38' +
-          'z"/>'#13#10'    <circle fill="#784719" cx="28" cy="21" r="1"/>'#13#10'    <c' +
-          'ircle fill="#784719" cx="20" cy="21" r="1"/>'#13#10'</svg>'#13#10
+          ' 48 48" enable-background="new 0 0 48 48">'#13#10'    <path fill="#219' +
+          '6F3" d="M37,40H11l-6,6V12c0-3.3,2.7-6,6-6h26c3.3,0,6,2.7,6,6v22C' +
+          '43,37.3,40.3,40,37,40z"/>'#13#10'    <g fill="#fff">'#13#10'        <rect x=' +
+          '"22" y="20" width="4" height="11"/>'#13#10'        <circle cx="24" cy=' +
+          '"15" r="2"/>'#13#10'    </g>'#13#10'</svg>'#13#10
       end
-    Width = 32
-    Height = 32
-    Size = 32
-    StoreAsText = True
-    Left = 384
-    Top = 432
-    Images = {}
+      item
+        IconName = 'accept_database'
+        SVGText =
+          '<svg version="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0' +
+          ' 48 48" enable-background="new 0 0 48 48">'#13#10'    <g fill="#D1C4E9' +
+          '">'#13#10'        <path d="M38,7H10C8.9,7,8,7.9,8,9v6c0,1.1,0.9,2,2,2h' +
+          '28c1.1,0,2-0.9,2-2V9C40,7.9,39.1,7,38,7z"/>'#13#10'        <path d="M3' +
+          '8,19H10c-1.1,0-2,0.9-2,2v6c0,1.1,0.9,2,2,2h28c1.1,0,2-0.9,2-2v-6' +
+          'C40,19.9,39.1,19,38,19z"/>'#13#10'        <path d="M38,31H10c-1.1,0-2,' +
+          '0.9-2,2v6c0,1.1,0.9,2,2,2h28c1.1,0,2-0.9,2-2v-6C40,31.9,39.1,31,' +
+          '38,31z"/>'#13#10'    </g>'#13#10'    <circle fill="#43A047" cx="38" cy="38" ' +
+          'r="10"/>'#13#10'    <polygon fill="#DCEDC8" points="42.5,33.3 36.8,39 ' +
+          '34.1,36.3 32,38.5 36.8,43.3 44.6,35.5"/>'#13#10'</svg>'#13#10
+      end>
+    Left = 192
+    Top = 152
+  end
 ```
-In the [Demo](Demo-(VCL)) supplied you can see the features in action...
+In the [Demo](Demo-(VCL)) supplied you can see the components in action...
 
 Discover the [component properties and methods here](Overview-(VCL))
