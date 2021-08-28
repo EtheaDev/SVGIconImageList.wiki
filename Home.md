@@ -75,12 +75,15 @@ In this repository you can find all the sources of components and some demos.
 
 ## Preview ##
 This image shows the component editor and the Demo (VCL version)
+
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg)
 
 This image shows the VCL SVGText-property editor
+
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGTextPropertyEditor.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGTextPropertyEditor.jpg)
 
 This image shows the component editor and the Demo (FMX version)
+
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SampleFMX.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SampleFMX.jpg)
 
 ## Quick overview of SVGIconImageList VCL Version ##
@@ -102,6 +105,12 @@ For recent versions of Delphi the recommended combination should be **TSVGIconIm
 The [SVG Icon Explorer](SVGIconExplorer) utility is located into SVGExplorer folder
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGIconExplorer.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGIconExplorer.jpg)
+
+## Integration into Windows Shell
+
+You can use [SVG Shell Extensions](https://github.com/EtheaDev/SVGShellExtensions) if you want to see your icons directly into Windows Explorer or you want to edit them using a powerful SVG Text Editor.
+
+![SVG Shell Extensions Preview](https://github.com/EtheaDev/SVGShellExtensions/blob/main/Images/PreviewThumbnailsLight.png)
 
 ## Demos
 
