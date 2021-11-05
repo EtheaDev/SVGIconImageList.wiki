@@ -42,9 +42,13 @@ Use "Delete" button at Image View level to delete all the selected Icons, or use
 
 You can also delete a single icon with the bottom button.
 
-### Export icons to file
+### Export icons to svg file
 
-Using "Export" button you can save a svg icons to files.
+Using "Export svg files..." button you can save multiple svg icons files into a folder.
+
+### Export icons to png file (with transparency)
+
+Using "Export png files..." button you can save multiple png files into a folder, of size defined in the above fields.
 
 ### Editing Icon proprerties
 
