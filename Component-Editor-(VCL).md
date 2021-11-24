@@ -4,7 +4,12 @@ You can set the properties of an SVGIconImageList or an SVGIconImageCollection c
 
 ## Operations
 In this figure you can see the advanced component editor for VCL version:
+
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg)
+
+And the same component editor with dark mode IDE:
+
+![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditorDark.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditorDark.jpg)
 
 At the top of the editor you can set the properties of your SVGIconImageList instance, like Size or Width and Height (if you are editing an SVGIconImageCollection this panel is not visible).
 
