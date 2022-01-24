@@ -11,7 +11,9 @@
 
 ## Installation
 
-Clone repository, open Package Group "SVGIconImageGroupPackages.groupproj" of your Delphi version located in: SVGIconImageList\Packages\DXXX.
+Clone repository into a {DevDirectory} (for example C:\Dev\SVGIconImageList).
+
+From Delphi IDE, open Package Group "SVGIconImageGroupPackages.groupproj" of your Delphi version located in: SVGIconImageList\Packages\DXXX (for example for Delphi 10.4 open C:\Dev\SVGIconImageList\Packages\D10_4\SVGIconImageListGroupPackages.groupproj
 
 Build RunTime package: SVGIconImageList_DXXX
 
@@ -19,9 +21,9 @@ Install DesignTime package: dclSVGIconImageList_DXXX
 
 **Remember to add those folders to Search Path:**
 
-_{InstallDir}\Source_
+_{DevDirectory}\Source_
 
-_{InstallDir}\Image32\Source_
+_{DevDirectory}\Image32\Source_
 
 ## Very important notice:
 
