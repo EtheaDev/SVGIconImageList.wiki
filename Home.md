@@ -41,11 +41,13 @@ Go to the [Index](Index) of the guide form complete support!
 
 There are four "SVG engines" implementation: 
 
-- Delphi Image32 (default): the new implementation, using Image32 library by Angus Johnson
+- Native Delphi Image32 (default): the new implementatio, using Image32 library by Angus Johnson
 
-- Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+
+- Native Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+
 
-- A wrapper to the native Windows Direct2D implementation 
+- Using SKIA4Delphi library, a cross-platform 2D graphics API based on Google's Skia Graphics Library
+
+- A wrapper to the native Windows Direct2D implementation
 
 - A wrapper to the "Cairo" library (written in C)
 
