@@ -45,14 +45,19 @@ Setting "Size" (or Width and Height) resize all Icons at the new size (not used 
 Setting "Zoom" resize all Icons with a zoom factor (from 10 to 100): by default zoom factor is 100.
 
 ### Advanced Component Editor
-At design time is very easy to build the Icons using the * [The Advanced Component Editor](Component-Editor-(FMX)) supplied with the component.
+At design time is very easy to build the Icons using [The Advanced Component Editor](Component-Editor-(FMX)) supplied with the component.
 
 ## TSVGIconImage component
 TSVGIconImage is an FMX component for Delphi derived from TImage component, that auto-build icon using a collection a TSVGIconFixedMultiResBitmap (derived from TFixedMultiResBitmap) to build bitmaps for different scale using different SVG Icons.
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png)
 
-At TSVGIconImageFMX component level you don't have to set nothing.
+At TSVGIconImageFMX component level you can set:
+* SVGText
+* Opacity
+
+### Proerty Editor
+At design time you can change SVGText using [The Property Editor](SVGText-Editor-FMX) supplied with the component.
 
 At TSVGIconFixedBitmapItem level you can define, for each Scale factor:
 * SVGText
