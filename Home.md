@@ -1,6 +1,6 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-### Actual official version 3.6.0 (VCL+FMX)
+### Actual official version 3.7.0 (VCL+FMX)
 
 | Component | Description |
 | - | - |
@@ -49,24 +49,21 @@ There are four "SVG engines" implementation:
 
 - A wrapper to the native Windows Direct2D implementation
 
-- A wrapper to the "Cairo" library (written in C)
-
 You can read more details [here.](Choice-of-Factories)
 
 ## Performance comparison
 
-This table shows the performance of the four rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 32x32 pixels.
+This table shows the performance of the four rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 128x128 pixels.
 
-Count | Icon set        |    TSVG | Image32 |    D2D |   Cairo | 
-  --: | :--             |     --: |     --: |    --: |     --: | 
- 997  | Font-Awesome    |   453ms |   453ms |  672ms |   516ms | 
- 654  | Papirus         |   547ms |   781ms<sup>(1)</sup> |  547ms |   891ms<sup>(1)</sup> | 
-5366  | Material-Design |  5031ms |  5094ms | 6531ms |  5828ms | 
+Count | Icon set        |    TSVG | Image32 |    D2D |SKIA4Delphi|
+  --: | :--             |     --: |     --: |    --: |     --:   |
+ 997  | Font-Awesome    |  1171ms |  1265ms | 1453ms |  1172ms   |
+ 654  | Papirus         |  1093ms |  2750ms<sup>(1)</sup> |  937ms | 1266ms<sup>(1)</sup> |
+5366  | Material-Design | 10796ms | 11015ms | 12001ms | 10688ms   |
 
-As you can see, the four engines perform differently depending on the icons and their complexity, but the two native Delphi implementation are the best.
+As you can see, the four engines perform differently depending on the icons and their complexity.
 
-<sup>(1)</sup>Notice that Image32 and Cairo are the only engines capable of rendering blur effect (that is always slow to calculate): this is the reason of "slow" performance to render Papirus icons that contains blur effect.
-
+<sup>(1)</sup>Notice that Image32 and SKIA4Delphi are the only engines capable of rendering blur effect (that is always slow to calculate): this is the reason of "slow" performance to render Papirus icons that contains blur effect.
 ### Available from Delphi XE3 to Delphi 10.4 (32bit and 64bit platforms)
 
 ### Delphi versions supported
@@ -148,10 +145,6 @@ These components use the followin libraries:
   Use of this file is permitted for commercial and non-commercial. Use, as long as the author is credited.  
   home page: <http://www.mwcs.de>  email: martin.walter@mwcs.de  
   This library is included in the svg folder of this project.
-- Cairo Delphi headers by [Henri Gourvest](https://github.com/kobi1970/delphignomevectorgraphic)
-  These files are included in the cairo folder of this project.
-- Cairo librsvg dlls by [DJMaster](http://www.djmaster.com/)
-  These files are included in the cairo/dlls folder of this project.
 - Image32 library by [Angus Johnson](http://www.angusj.com/delphi/image32/Docs/_Body.htm)
   These files are included in the Image32/Source and Image32/source/Image32_SVG folders
 
