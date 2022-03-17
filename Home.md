@@ -149,8 +149,12 @@ These components use the followin libraries:
   Use of this file is permitted for commercial and non-commercial. Use, as long as the author is credited.  
   home page: <http://www.mwcs.de>  email: martin.walter@mwcs.de  
   This library is included in the svg folder of this project.
+
 - Image32 library by [Angus Johnson](http://www.angusj.com/delphi/image32/Docs/_Body.htm)
   These files are included in the Image32/Source and Image32/source/Image32_SVG folders
+
+- SKIA4Delphi library [SKIA4Delphi project](https://github.com/skia4delphi/skia4delphi)
+  These files are included in the Skia4Delphi/Source, Skia4Delphi/Source/VCL and Skia4Delphi/Source/FMX folders
 
 Many thanks to **Vincent Parrett** and **Kiriakos Vlahos** for their great contibution.
 
