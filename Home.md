@@ -13,7 +13,7 @@
 
 You can install a copy of this project from GetIt Package manager, but if you want to use the latest version, clone this repository into a {DevDirectory} (for example C:\Dev\SVGIconImageList).
 
-From Delphi IDE, open Package Group "SVGIconImageGroupPackages.groupproj" of your Delphi version located in: SVGIconImageList\Packages\DXXX (for example for Delphi 10.4 open C:\Dev\SVGIconImageList\Packages\D10_4\SVGIconImageListGroupPackages.groupproj
+WARNING: from versione 3.7.0 to 3.8.0 the package names for Delphi 10.4 and 11 are changed to Libsuffix (auto), so you must uninstall older packages before installing new packages.
 
 Build RunTime package: SVGIconImageList_DXXX
 
