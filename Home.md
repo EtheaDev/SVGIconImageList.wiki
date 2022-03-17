@@ -1,6 +1,6 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-### Actual official version 3.7.0 (VCL+FMX)
+### Actual official version 3.8.0 (VCL+FMX)
 
 | Component | Description |
 | - | - |
@@ -19,11 +19,15 @@ Build RunTime package: SVGIconImageList_DXXX
 
 Install DesignTime package: dclSVGIconImageList_DXXX
 
+**WARNING: from versione 3.7.0 to 3.8.0 the package names for Delphi 11 are changed from D11_0 to D11, so you must uninstall older packages before installing new packages.
+
 **Remember to add those folders to Search Path:**
 
 _{DevDirectory}\Source_
 
 _{DevDirectory}\Image32\Source_
+
+_{DevDirectory}\Skia4Delphi\Source_
 
 ## Very important notice:
 
