@@ -1,6 +1,6 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-### Actual official version 3.8.0 (VCL+FMX)
+### Actual official version 3.8.2 (VCL+FMX)
 
 | Component | Description |
 | - | - |
