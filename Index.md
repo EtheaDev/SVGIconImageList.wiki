@@ -1,5 +1,6 @@
 ## Index
 * [Choice of Factories](Choice-of-Factories)
+  * [SVG Viewer Demo](SVG-Viewer-(VCL))
 * [Use as "Virtual" image collection](Virtual-image-collection)
 * [Overview of the VCL component](Overview-(VCL))
   * [Usage of the component](Usage-(VCL))
