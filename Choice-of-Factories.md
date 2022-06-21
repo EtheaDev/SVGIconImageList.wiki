@@ -1,4 +1,4 @@
-# Choice of SVG Factories (Delphi Image32, Delphi TSVG, SKIA4Delphi, Direct2D wrapper or Cairo wrapper)
+# Choice of SVG Factories (Delphi Image32, Delphi TSVG, SKIA4Delphi or Direct2D wrapper)
 
 SVGIconImageList provides four alternative ways of parsing and displaying SVG files:
 
@@ -8,15 +8,13 @@ You can choose two native Delphi implementations (working with VCL and FMX):
 
 2. Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+ (FMX only in Windows)
 
-3. or choose a wrapper to the "Cairo" library (written in C) that work only with VCL on Windows.
+3. or choose the use of SKIA4Delphi library, a cross-platform 2D graphics API based on Google's Skia Graphics Library (incomplete support)
 
-4. or choose the use of SKIA4Delphi library, a cross-platform 2D graphics API based on Google's Skia Graphics Library (incomplete support)
+4. Then, it's possibile to "prefer" a native [Windows SVG support](https://docs.microsoft.com/en-us/windows/win32/direct2d/svg-support) which is based on **Direct2D**, written by Kiriakos Vlahos. This is only available in Windows 10 with the Creators Update: if not present the library uses one of the first three choice (TSVG or Image32 or Cairo).
 
-5. Then, it's possibile to "prefer" a native [Windows SVG support](https://docs.microsoft.com/en-us/windows/win32/direct2d/svg-support) which is based on **Direct2D**, written by Kiriakos Vlahos. This is only available in Windows 10 with the Creators Update: if not present the library uses one of the first three choice (TSVG or Image32 or Cairo).
+## Comparison of the four factories
 
-## Comparison of the five factories
-
-If you want to compare the four factories you can use the project Demo\SVGViewer\SvgViewer.dpr and look at the resulting rendered images by the engines:
+If you want to compare the four factories you can use the SVGViewer demo project and look at the resulting rendered images by the engines:
 
 ![SVGViewer demo](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGViewer_example.jpg)
 
