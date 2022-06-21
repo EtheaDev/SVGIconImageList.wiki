@@ -8,6 +8,7 @@ The demo, by default, points to the SVGIconImageList\Demo\svg_examples folder wh
 
 SVG Viewer in action:
 
+![SVG Viewer Video](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVG_Viewer.gif)
 
 Scrolling the list of files (on the right) you can see the rendering result.
 As you can see, the best engine at the moment is Image32, Angus Johnson's library, which is the default engine used by SVGIconImageList.
