@@ -6,6 +6,9 @@ Warning: to start the application make sure you have enabled SKIA and therefore 
 
 The demo, by default, points to the SVGIconImageList\Demo\svg_examples folder which contains a series of SVG files with particular characteristics, to test the rendering quality of the 4 engines, visible in the 4 boxes on the left.
 
+SVG Viewer in action:
+
+
 Scrolling the list of files (on the right) you can see the rendering result.
 As you can see, the best engine at the moment is Image32, Angus Johnson's library, which is the default engine used by SVGIconImageList.
 
