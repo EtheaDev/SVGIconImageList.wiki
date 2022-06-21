@@ -14,7 +14,7 @@ You can choose two native Delphi implementations (working with VCL and FMX):
 
 ## Comparison of the four factories
 
-If you want to compare the four factories you can use the SVGViewer demo project and look at the resulting rendered images by the engines:
+If you want to compare the four factories you can use the [SVG Viewer Demo](SVG-Viewer-(VCL)) and look at the resulting rendered images by the engines:
 
 ![SVGViewer demo](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGViewer_example.jpg)
 
