@@ -29,6 +29,12 @@ _{DevDirectory}\Image32\Source_
 
 _{DevDirectory}\Skia4Delphi\Source_
 
+**or if you want to use dcu units:**
+
+_{DevDirectory}\Lib\D11\$(Platform)$(Config)
+
+(if you need 64 bit dcu files, rebuild packages with 64Bit platform).
+
 ## Very important notice:
 
 The correct use of these components are in "virtual" mode: **TVirtualImageList** (available from D10.3) and **TSVGIconVirtualImageList** both use images from **TSVGIconImageCollection** as explained [here...](Virtual-image-collection)
