@@ -15,7 +15,7 @@ You can install a copy of this project from GetIt Package manager, but if you wa
 
 WARNING: from versione 3.7.0 to 3.8.0 the package names for Delphi 10.4 and 11 are changed to Libsuffix (auto), so you must uninstall older packages before installing new packages.
 
-Open your package group from \svgIconImageList\Packages\DelphiVersion folder, (for example SVGIconImageListGroupPackages.groupproj), then buil all run-time packages and install design time packages.
+Open your package group from \svgIconImageList\Packages\DelphiVersion folder, (for example SVGIconImageListGroupPackages.groupproj), then buil all run-time packages and install design-time packages.
 
 **WARNING: from versione 3.7.0 to 3.8.0 the package names for Delphi 11 are changed from D11_0 to D11, so you must uninstall older packages before installing new packages.
 
