@@ -9,15 +9,13 @@
 | ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png) | **TSVGIconImage** is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...) |
 | ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png) | **TSVGIconImageList** is an extended ImageList for Delphi (VCL+FMX) with an embedded SVG image collection: **the VCL component is deprecated**, we recommend to use SVGIconImageCollection + SVGIconVirtualImageList also for older Delphi versions! |
 
+You can read more details [here.](https://github.com/EtheaDev/SVGIconImageList/wiki/Choice-of-Factories)
+
 ## Installation
 
 You can install a copy of this project from GetIt Package manager, but if you want to use the latest version, clone this repository into a {DevDirectory} (for example C:\Dev\SVGIconImageList).
 
-WARNING: from versione 3.7.0 to 3.8.0 the package names for Delphi 10.4 and 11 are changed to Libsuffix (auto), so you must uninstall older packages before installing new packages.
-
 Open your package group from \svgIconImageList\Packages\DelphiVersion folder, (for example SVGIconImageListGroupPackages.groupproj), then buil all run-time packages and install design-time packages.
-
-**WARNING: from versione 3.7.0 to 3.8.0 the package names for Delphi 11 are changed from D11_0 to D11, so you must uninstall older packages before installing new packages.
 
 **Remember to add those folders to Search Path:**
 
@@ -25,54 +23,55 @@ _{DevDirectory}\Source_
 
 _{DevDirectory}\Image32\Source_
 
-_{DevDirectory}\Skia4Delphi\Source_
-
 **or if you want to use dcu units:**
 
 _{DevDirectory}\Lib\D11\$(Platform)$(Config)
 
 (if you need 64 bit dcu files, rebuild packages with 64Bit platform).
 
-## Very important notice:
+## Very important notice
 
-The correct use of these components are in "virtual" mode: **TVirtualImageList** (available from D10.3) and **TSVGIconVirtualImageList** both use images from **TSVGIconImageCollection** as explained [here...](Virtual-image-collection)
+WARNING: From version 4.0, **TSVGIconVirtualImageList** inherits from **TVirtualImageList** (using Delphi 10.3 to latest). For previous Delphi versions **TSVGIconVirtualImageList** inherits from **TSVGIconImageListBase**.
 
-We advise that TSVGIconVirtualImageList should be used only for versions of Delphi before 10.3.
+An important difference is that a TVirtualImageList may use and create only a subset of the images in the collection.
 
-The **TSVGIconImageCollection** inherits from TCustomImageCollection, so you can also use it with the TVirtualImage component and place SVG icons into the new TControlList component (available from Delphi 10.4.2), as explained [here...](https://github.com/EtheaDev/SVGIconImageList/wiki/TControlList-with-SVGIconImageCollection)
+Although, the standard TVirtualImageList does not have the FixedColor, GrayScale, ApplyToRootOnly and Opacity properties, these properties exist at the TSVGIconImageCollection and they would be reflected on the linked TVirtualImageList, but if you change those properties at collection level, all the VirtualImageList linked changes!
+
+For this reasons, now TSVGIconVirtualImageList have also FixedColor, GrayScale, ApplyToRootOnly and Opacity properties, so you can setup those properties only at VirtualImageList level, and you can share the same TSVGIconImageCollection from many VirtualImageList with different poperties, as you can see in the new SVGIconVirtualImageListDemo.
+
+So, if you are using those components from Delphi 10.3, the recommended combination should be **TSVGIconImageCollection + TSVGIconVirtualImageList**.
+
+Don't forget also the importance of PreserveItems when you have a large ImageCollection with many linked Actions. Without setting this property to "True", everytime you add or remove an icon in the collection, you have to check and change the ImageIndex of all the Actions.
+
+Another feature available from Delphi 10.4 version, is that **TSVGIconImageCollection** inherits from TCustomImageCollection, so you can also use it with the TVirtualImage component and place SVG icons into the TControlList component, as explained [here...](https://github.com/EtheaDev/SVGIconImageList/wiki/TControlList-with-SVGIconImageCollection)
+
+## Choose your preferred SVG engine!
+
+There are three implementation:
+
+- **Native Delphi Image32** (default), uses Image32 library by Angus Johnson
+
+- Using **Skia4Delphi** library, a cross-platform 2D graphics API based on Google's Skia Graphics Library
+
+- A wrapper to the native Windows **Direct2D** implementation
 
 ## Index help guide
 
 Go to the [Index](Index) of the guide form complete support!
 
-## New in version 2.3: four SVG engines available and Android+iOS support!
-
-There are four "SVG engines" implementation: 
-
-- Native Delphi Image32 (default): the new implementatio, using Image32 library by Angus Johnson
-
-- Native Delphi TSVG: the first native Delphi code, based on Martin's work which is using GDI+
-
-- Using SKIA4Delphi library, a cross-platform 2D graphics API based on Google's Skia Graphics Library
-
-- A wrapper to the native Windows Direct2D implementation
-
-You can read more details [here.](Choice-of-Factories)
-
 ## Performance comparison
 
-This table shows the performance of the four rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 128x128 pixels.
+This table shows the performance of the three rendering engines tested with SVGExplorer, using a significant amount of icons from different sets, rendered at 128x128 pixels.
 
-Count | Icon set        |    TSVG | Image32 |    D2D |SKIA4Delphi|
-  --: | :--             |     --: |     --: |    --: |     --:   |
- 997  | Font-Awesome    |  1171ms |  1265ms | 1453ms |  1172ms   |
- 654  | Papirus         |  1093ms |  2750ms<sup>(1)</sup> |  937ms | 1266ms<sup>(1)</sup> |
-5366  | Material-Design | 10796ms | 11015ms | 12001ms | 10688ms   |
+Count | Icon set        | Image32 |    D2D |Skia4Delphi|
+  --: | :--             |     --: |    --: |     --:   |
+ 997  | Font-Awesome    |  1265ms | 1453ms |  1172ms   |
+ 654  | Papirus         |  2750ms<sup>(1)</sup> |  937ms | 1266ms<sup>(1)</sup> |
+5366  | Material-Design | 11015ms | 12001ms | 10688ms   |
 
-As you can see, the four engines perform differently depending on the icons and their complexity.
+As you can see, the three engines perform differently depending on the icons and their complexity.
 
-<sup>(1)</sup>Notice that Image32 and SKIA4Delphi are the only engines capable of rendering blur effect (that is always slow to calculate): this is the reason of "slow" performance to render Papirus icons that contains blur effect.
-### Available from Delphi XE3 to Delphi 10.4 (32bit and 64bit platforms)
+<sup>(1)</sup>Notice that Image32 and Skia4Delphi are the only engines capable of rendering blur effect (that is always slow to calculate): this is the reason of "slow" performance to render Papirus icons that contains blur effect.
 
 ### Delphi versions supported
 
@@ -111,13 +110,13 @@ Resize Icons at any pixel size settings Size (or Width and Height) of the ImageL
 
 ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/NativeVirtualImageList.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/NativeVirtualImageList.jpg)
 
-For recent versions of Delphi the recommended combination should be **TSVGIconImageCollection + TVirtualImageList**. Don't forget also the importance of PreserveItems when you have a large ImageCollection with many linked Actions. Without setting this property to "True", everytime you add or remove an icon in the collection, you have to check and change the ImageIndex of all the Actions.
+### UTILITIES
 
-## SVG Icon Explorer Utility
+The [SVG Viewer Demo](https://github.com/EtheaDev/SVGIconImageList/wiki/SVG-Viewer-(VCL)) is useful to check the rendering quality of the engines available.
 
-The [SVG Icon Explorer](SVGIconExplorer) utility is located into SVGExplorer folder
+The [SVG Icon Explorer](https://github.com/EtheaDev/SVGIconImageList/wiki/SVGIconExplorer) utility is useful to explore and preview your svg image collections.
 
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGIconExplorer.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGIconExplorer.jpg)
+You can use [SVG Shell Extensions](https://github.com/EtheaDev/SVGShellExtensions) if you want to see your icons directly into Windows Explorer or you want to edit them using a powerful **SVG Text Editor**.
 
 ## Integration into Windows Shell
 
@@ -149,15 +148,10 @@ Licensed under the [Apache License, Version 2.0](http://www.apache.org/licenses/
 
 These components use the followin libraries:
 
-- SVG library by Martin Walter (Original version (c) 2005, 2008) with license:  
-  Use of this file is permitted for commercial and non-commercial. Use, as long as the author is credited.  
-  home page: <http://www.mwcs.de>  email: martin.walter@mwcs.de  
-  This library is included in the svg folder of this project.
-
 - Image32 library by [Angus Johnson](http://www.angusj.com/delphi/image32/Docs/_Body.htm)
   These files are included in the Image32/Source and Image32/source/Image32_SVG folders
 
-- SKIA4Delphi library [SKIA4Delphi project](https://github.com/skia4delphi/skia4delphi)
+- Skia4Delphi library [SKIA4Delphi project](https://github.com/skia4delphi/skia4delphi)
   These files are included in the Skia4Delphi/Source, Skia4Delphi/Source/VCL and Skia4Delphi/Source/FMX folders
 
 Many thanks to **Vincent Parrett** and **Kiriakos Vlahos** for their great contibution.
