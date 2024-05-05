@@ -1,6 +1,6 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-### Actual official version 4.1.3 (VCL+FMX)
+### Actual official version 4.1.4 (VCL+FMX)
 
 | Component | Description |
 | - | - |
@@ -25,7 +25,7 @@ _{DevDirectory}\Image32\Source_
 
 **or if you want to use dcu units:**
 
-_{DevDirectory}\Lib\D11\$(Platform)$(Config)
+_{DevDirectory}\Lib\D12\$(Platform)$(Config)
 
 (if you need 64 bit dcu files, rebuild packages with 64Bit platform).
 
@@ -146,19 +146,18 @@ Licensed under the [Apache License, Version 2.0](http://www.apache.org/licenses/
 
 ### THANKS TO
 
-These components use the followin libraries:
+These components uses the followin libraries:
 
-- Image32 library by [Angus Johnson](http://www.angusj.com/delphi/image32/Docs/_Body.htm)
+- Image32 library by [Angus Johnson](https://angusj.com/image32/Docs/_Body.htm)
+
   These files are included in the Image32/Source and Image32/source/Image32_SVG folders
 
-- Skia4Delphi library [SKIA4Delphi project](https://github.com/skia4delphi/skia4delphi)
-  These files are included in the Skia4Delphi/Source, Skia4Delphi/Source/VCL and Skia4Delphi/Source/FMX folders
+  Copyright [Boost Software License Version 1](https://www.boost.org/LICENSE_1_0.txt)
+
+- Skia4Delphi Library by [the autohors](https://skia4delphi.org/)
+
+  These files are included in the Skia4Delphi/Source folder
+
+  Copyright [MIT-License](https://github.com/skia4delphi/skia4delphi?tab=MIT-1-ov-file)
 
 Many thanks to **Vincent Parrett** and **Kiriakos Vlahos** for their great contibution.
-
-**TSVGIconImageList** and **TSVGIconImage** are similar to **TSVGImageList** and **TSVGImage** included into project: [https://github.com/ekot1/DelphiSVG.git](https://github.com/ekot1/DelphiSVG.git)
-but those versions are more efficient in performances, with many fixes added, plus some features like SVGText property, store icons in Text format into dfm, GrayScale and FixedColor, VirtualImageList support and more...
-
-**TSVGIconImageListFMX** and **TSVGIconImageFMX** are similar to **TIconFontsImageListFMX** and **TIconFontsImage** included into similar project made by Ethea for Icon Fonts: [https://github.com/EtheaDev/IconFontsImageList](https://github.com/EtheaDev/IconFontsImageList)
-
-
