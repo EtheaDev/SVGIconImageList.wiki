@@ -1,5 +1,3 @@
-﻿# REST API Search Service
-
 # REST API Search Service
 
 For the component Editor (both VCL and FMX) you can select "Add from WEB" to search and select Icon directly from the WEB, thanks to an API-REST service provided by [https://iconify.design/](https://iconify.design/)
