@@ -1,37 +1,28 @@
 ## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
-### Actual official version 4.2.1 (VCL+FMX)
+### Actual official version 4.3.0 (VCL+FMX)
 
 | Component | Description |
 | - | - |
-| ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageCollectionComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageCollectionComponentIcon.png) | **TSVGIconImageCollection** is collection of SVG Images for Delphi to provide a centralized list of images for SVGIconVirtualImageLists (only for VCL) |
-| ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconVirtualImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconVirtualImageListComponentIcon.png) | **TSVGIconVirtualImageList** is a special "virtual" ImageList for Delphi linked to an SVGIconImageCollection (only for VCL) to simplify use of SVG Icons (resize, opacity, grayscale and more...) |
-| ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageComponentIcon.png) | **TSVGIconImage** is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...) |
-| ![https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png](https://github.com/EtheaDev/SVGIconImageList/blob/master/Packages/SVGIconImageListComponentIcon.png) | **TSVGIconImageList** is an extended ImageList for Delphi (VCL+FMX) with an embedded SVG image collection: **the VCL component is deprecated**, we recommend to use SVGIconImageCollection + SVGIconVirtualImageList also for older Delphi versions! |
+| ![SVGIconImageCollectionComponentIcon.png](./Packages/SVGIconImageCollectionComponentIcon.png) | **TSVGIconImageCollection** is collection of SVG Images for Delphi to provide a centralized list of images for SVGIconVirtualImageLists (only for VCL) |
+| ![SVGIconVirtualImageListComponentIcon.png](./Packages/SVGIconVirtualImageListComponentIcon.png) | **TSVGIconVirtualImageList** is a special "virtual" ImageList for Delphi linked to an SVGIconImageCollection (only for VCL) to simplify use of SVG Icons (resize, opacity, grayscale and more...) |
+| ![SVGIconImageComponentIcon.png](./Packages/SVGIconImageComponentIcon.png) | **TSVGIconImage** is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...) |
+| ![SVGIconImageListComponentIcon.png](./Packages/SVGIconImageListComponentIcon.png) | **TSVGIconImageList** is an extended ImageList for Delphi (VCL+FMX) with an embedded SVG image collection. Use this component to simplify replace of ImageList for older Delphi Apps and obtain auto-scaling of Icons! |
 
-You can read more details [here.](https://github.com/EtheaDev/SVGIconImageList/wiki/Choice-of-Factories)
+## Now you can search and download Icons directly from the WEB!
 
-## Installation
+From version 4.3 an integrated service is now available in the component editor to download SVG icons from the WEB, via the API provided by [iconify.design](https://iconify.design/).
 
-You can install a copy of this project from GetIt Package manager, but if you want to use the latest version, clone this repository into a {DevDirectory} (for example C:\Dev\SVGIconImageList).
+Now you can select "Add from WEB" in the Component Editor: a new form to search and Download from the WEB is available for both VCL and FMX Platforms.
 
-Open your package group from \svgIconImageList\Packages\DelphiVersion folder, (for example SVGIconImageListGroupPackages.groupproj), then buil all run-time packages and install design-time packages.
+![SVG_REST_Client_Search](./Demo/Images/SVG_REST_Client_Search.jpg)
 
-**Remember to add those folders to Search Path:**
+Read the [wiki page](https://github.com/EtheaDev/SVGIconImageList/wiki/RESTAPISearch) to understand how to easily download SVG icons from the WEB and include them in the SVGIconImageList or SVGIconImageCollection.
 
-_{DevDirectory}\Source_
 
-_{DevDirectory}\Image32\Source_
+## Important notice
 
-**or if you want to use dcu units:**
-
-_{DevDirectory}\Lib\D12\$(Platform)$(Config)
-
-(if you need 64 bit dcu files, rebuild packages with 64Bit platform).
-
-## Very important notice
-
-WARNING: From version 4.0, **TSVGIconVirtualImageList** inherits from **TVirtualImageList** (using Delphi 10.3 to latest). For previous Delphi versions **TSVGIconVirtualImageList** inherits from **TSVGIconImageListBase**.
+From version 4.0, **TSVGIconVirtualImageList** inherits from **TVirtualImageList** (using Delphi 10.3 to latest). For previous Delphi versions **TSVGIconVirtualImageList** inherits from **TSVGIconImageListBase**.
 
 An important difference is that a TVirtualImageList may use and create only a subset of the images in the collection.
 
@@ -39,7 +30,7 @@ Although, the standard TVirtualImageList does not have the FixedColor, GrayScale
 
 For this reasons, now TSVGIconVirtualImageList have also FixedColor, GrayScale, ApplyToRootOnly and Opacity properties, so you can setup those properties only at VirtualImageList level, and you can share the same TSVGIconImageCollection from many VirtualImageList with different poperties, as you can see in the new SVGIconVirtualImageListDemo.
 
-So, if you are using those components from Delphi 10.3, the recommended combination should be **TSVGIconImageCollection + TSVGIconVirtualImageList**.
+For this reason, if you are using those components from Delphi 10.3, the recommended combination should be **TSVGIconImageCollection + TSVGIconVirtualImageList**.
 
 Don't forget also the importance of PreserveItems when you have a large ImageCollection with many linked Actions. Without setting this property to "True", everytime you add or remove an icon in the collection, you have to check and change the ImageIndex of all the Actions.
 
@@ -73,42 +64,25 @@ As you can see, the three engines perform differently depending on the icons and
 
 <sup>(1)</sup>Notice that Image32 and Skia4Delphi are the only engines capable of rendering blur effect (that is always slow to calculate): this is the reason of "slow" performance to render Papirus icons that contains blur effect.
 
-### Delphi versions supported
+### Available from Delphi XE3 to Delphi 12 (VCL and FMX Platforms)
 
-The VCL components are compatible with Delphi versions starting from Delphi XE6 to actual version.
+![Delphi 12 Support](./Demo/Images/SupportingDelphi.jpg)
 
-The FMX components are compatible with Delphi versions starting from Delphi 10.2 to actual version. Now the only platform supported is Windows!
+Related links: [embarcadero.com](https://www.embarcadero.com) - [learndelphi.org](https://learndelphi.org)
 
-In this repository you can find all the sources of components and some demos.
+**Sample image of VCL version**
 
-## Preview ##
-This image shows the component editor and the Demo (VCL version)
+![Sample.jpg](./Demo/Images/Sample.jpg)
 
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Sample.jpg)
+**Sample image of FMX (Windows) version**
 
-This image shows the VCL SVGText-property editor (into a Dark styled Delphi IDE)
+![SampleFMX.jpg](./Demo/Images/SampleFMX.jpg)
 
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGTextPropertyEditorDark.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGTextPropertyEditorDark.jpg)
+**Sample images of the VCL SVGText-property editor (VCL and FMX)**
 
-This image shows the FMX SVGText-property editor
+![SVGTextPropertyEditor.jpg](./Demo/Images/SVGTextPropertyEditor.jpg)
 
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGTextPropertyEditorFMX.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SVGTextPropertyEditorFMX.jpg)
-
-This image shows the component editor and the Demo (FMX version)
-
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SampleFMX.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/SampleFMX.jpg)
-
-## Quick overview of SVGIconImageList VCL Version ##
-
-Use the [advanced Component Editor (VCL)](Component-Editor-(VCL)) to easily create your SVG Icons, loading from files or settings SVGText property. You can also define categories for icons.
-
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/ComponentEditor.jpg)
-
-Resize Icons at any pixel size settings Size (or Width and Height) of the ImageList.
-
-## From D10.3: use TSVGIconImageCollection with native TVirtualImageList ##
-
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/NativeVirtualImageList.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/NativeVirtualImageList.jpg)
+![SVGTextPropertyEditorFMX.jpg](./Demo/Images/SVGTextPropertyEditorFMX.jpg)
 
 ### UTILITIES
 
