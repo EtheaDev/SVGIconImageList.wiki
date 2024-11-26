@@ -1,13 +1,13 @@
-## Welcome to the SVGIconFontImageList guide (VCL+FMX)
+﻿## Welcome to the SVGIconFontImageList guide (VCL+FMX)
 
 ### Actual official version 4.3.0 (VCL+FMX)
 
 | Component | Description |
 | - | - |
-| ![SVGIconImageCollectionComponentIcon.png](./Packages/SVGIconImageCollectionComponentIcon.png) | **TSVGIconImageCollection** is collection of SVG Images for Delphi to provide a centralized list of images for SVGIconVirtualImageLists (only for VCL) |
-| ![SVGIconVirtualImageListComponentIcon.png](./Packages/SVGIconVirtualImageListComponentIcon.png) | **TSVGIconVirtualImageList** is a special "virtual" ImageList for Delphi linked to an SVGIconImageCollection (only for VCL) to simplify use of SVG Icons (resize, opacity, grayscale and more...) |
-| ![SVGIconImageComponentIcon.png](./Packages/SVGIconImageComponentIcon.png) | **TSVGIconImage** is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...) |
-| ![SVGIconImageListComponentIcon.png](./Packages/SVGIconImageListComponentIcon.png) | **TSVGIconImageList** is an extended ImageList for Delphi (VCL+FMX) with an embedded SVG image collection. Use this component to simplify replace of ImageList for older Delphi Apps and obtain auto-scaling of Icons! |
+| ![SVGIconImageCollectionComponentIcon.png](./Images/SVGIconImageCollectionComponentIcon.png) | **TSVGIconImageCollection** is collection of SVG Images for Delphi to provide a centralized list of images for SVGIconVirtualImageLists (only for VCL) |
+| ![SVGIconVirtualImageListComponentIcon.png](./Images/SVGIconVirtualImageListComponentIcon.png) | **TSVGIconVirtualImageList** is a special "virtual" ImageList for Delphi linked to an SVGIconImageCollection (only for VCL) to simplify use of SVG Icons (resize, opacity, grayscale and more...) |
+| ![SVGIconImageComponentIcon.png](./Images/SVGIconImageComponentIcon.png) | **TSVGIconImage** is an extended Image component for Delphi (VCL+FMX) to show any SVG image directly or included into a an SVGIconImageList with all functionality (stretch, opacity, grayscale and more...) |
+| ![SVGIconImageListComponentIcon.png](./Images/SVGIconImageListComponentIcon.png) | **TSVGIconImageList** is an extended ImageList for Delphi (VCL+FMX) with an embedded SVG image collection. Use this component to simplify replace of ImageList for older Delphi Apps and obtain auto-scaling of Icons! |
 
 ## Now you can search and download Icons directly from the WEB!
 
@@ -15,7 +15,7 @@ From version 4.3 an integrated service is now available in the component editor 
 
 Now you can select "Add from WEB" in the Component Editor: a new form to search and Download from the WEB is available for both VCL and FMX Platforms.
 
-![SVG_REST_Client_Search](./Demo/Images/SVG_REST_Client_Search.jpg)
+![SVG_REST_Client_Search](./Images/SVG_REST_Client_Search.jpg)
 
 Read the [wiki page](https://github.com/EtheaDev/SVGIconImageList/wiki/RESTAPISearch) to understand how to easily download SVG icons from the WEB and include them in the SVGIconImageList or SVGIconImageCollection.
 
@@ -66,23 +66,23 @@ As you can see, the three engines perform differently depending on the icons and
 
 ### Available from Delphi XE3 to Delphi 12 (VCL and FMX Platforms)
 
-![Delphi 12 Support](./Demo/Images/SupportingDelphi.jpg)
+![Delphi 12 Support](./Images/SupportingDelphi.jpg)
 
 Related links: [embarcadero.com](https://www.embarcadero.com) - [learndelphi.org](https://learndelphi.org)
 
 **Sample image of VCL version**
 
-![Sample.jpg](./Demo/Images/Sample.jpg)
+![Sample.jpg](./Images/Sample.jpg)
 
 **Sample image of FMX (Windows) version**
 
-![SampleFMX.jpg](./Demo/Images/SampleFMX.jpg)
+![SampleFMX.jpg](./Images/SampleFMX.jpg)
 
 **Sample images of the VCL SVGText-property editor (VCL and FMX)**
 
-![SVGTextPropertyEditor.jpg](./Demo/Images/SVGTextPropertyEditor.jpg)
+![SVGTextPropertyEditor.jpg](./Images/SVGTextPropertyEditor.jpg)
 
-![SVGTextPropertyEditorFMX.jpg](./Demo/Images/SVGTextPropertyEditorFMX.jpg)
+![SVGTextPropertyEditorFMX.jpg](./Images/SVGTextPropertyEditorFMX.jpg)
 
 ### UTILITIES
 
@@ -96,19 +96,19 @@ You can use [SVG Shell Extensions](https://github.com/EtheaDev/SVGShellExtension
 
 You can use [SVG Shell Extensions](https://github.com/EtheaDev/SVGShellExtensions) if you want to see your icons directly into Windows Explorer or you want to edit them using a powerful SVG Text Editor.
 
-![SVG Shell Extensions Preview](https://github.com/EtheaDev/SVGShellExtensions/blob/main/Images/PreviewThumbnailsLight.png)
+![SVG Shell Extensions Preview](https://raw.githubusercontent.com/EtheaDev/SVGShellExtensions/main/Images/PreviewThumbnailsLight.png)
 
 ## Demos
 
 The [VCL Demo](Demo-(VCL)) is located into specific Delphi version folder: Demo\DXXX\SVGIconImageListDemo.dpr
 
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Demo.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/Demo.jpg)
+![./Images/Demo.jpg](./Images/Demo.jpg)
 
 With the demo you can resize icons at any dimension, change VCL style to check visibility on different colors, apply GrayScale effect or Fixed Color effect and resize SVGIconImage to se a perfect rescaling of icons.
 
 The [FMX Demo](Demo-(FMX)) is located into specific Delphi version folder: Demo\DXXX\SVGIconImageListDemoFMX.dpr
 
-![https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/DemoFMX.jpg](https://github.com/EtheaDev/SVGIconImageList/blob/master/Demo/Images/DemoFMX.jpg)
+![./Images/DemoFMX.jpg](./Images/DemoFMX.jpg)
 
 With the demo you can see the icons at different dimension, into ListBoxitems, and into different TGliph with perfect rescaling of icons. You can apply GrayScale effect or Fixed Color Effect.
 
