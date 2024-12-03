@@ -9,8 +9,6 @@
   * [The Advanced Component Editor](Component-Editor-(FMX))
   * [Usage of the component](Usage-(FMX))
 * [Demo Project (VCL)](Demo-(VCL))
-  * [Resize icons](ResizeIcons)
-  * [Measure Performance](MeasurePerformance)
 * [Demo Project (FMX)](Demo-(FMX))
   * [Demo for TSVGIconImageFMX](TSVGIconImageFMX-Demo)
   * [Demo for TSVGIconImageListFMX](TSVGIconImageListFMX-Demo)
